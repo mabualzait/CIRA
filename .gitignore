@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories (keep structure, ignore contents)
+data/chroma/
+data/uploads/*
+data/regulatory_docs/*
+!data/regulatory_docs/.gitkeep
+!data/uploads/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Coverage & testing
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+*.tar.gz
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
