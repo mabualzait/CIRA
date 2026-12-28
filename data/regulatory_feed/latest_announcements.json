@@ -1,0 +1,1742 @@
+{
+  "updated_at": "2026-12-28 05:29 UTC",
+  "feeds_active": 12,
+  "feeds_total": 13,
+  "total_announcements": 93,
+  "sources": {
+    "dfsa_uae": {
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.dfsa.ae/news",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "cbuae": {
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://www.centralbank.ae/en/news-and-publications/news-and-insights/",
+      "ok": true,
+      "items_fetched": 6,
+      "error": null
+    },
+    "sama_ksa": {
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "adgm_fsra": {
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://www.adgm.com/media/announcements",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "cbb_bahrain": {
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://www.cbb.gov.bh/media-center/",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "qcb_qatar": {
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://www.qcb.gov.qa/",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "cbk_kuwait": {
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://www.cbk.gov.kw/",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "cbo_oman": {
+      "authority": "Central Bank of Oman",
+      "short_name": "CBO",
+      "jurisdiction": "Oman",
+      "region": "GCC",
+      "feed_type": "news_rss",
+      "official_portal": "https://cbo.gov.om/",
+      "ok": false,
+      "items_fetched": 0,
+      "error": null
+    },
+    "bis_press": {
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.bis.org/press/index.htm",
+      "ok": true,
+      "items_fetched": 7,
+      "error": null
+    },
+    "bis_fsi": {
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.bis.org/fsi/publications.htm",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "fed_bcreg": {
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "ecb_ssm": {
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.bankingsupervision.europa.eu/press/pr/html/index.en.html",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    },
+    "boe_pra": {
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "feed_type": "official_rss",
+      "official_portal": "https://www.bankofengland.co.uk/prudential-regulation/publication",
+      "ok": true,
+      "items_fetched": 8,
+      "error": null
+    }
+  },
+  "announcements": [
+    {
+      "id": "5b974f992e794759",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Saudi Central Bank decision on SAMA bill offering - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HcVQzRU5ZcjN1STdXdE5FRnJkejkxVUMxLW0xUzRWZ0VWdC1UdTNmdTZuNnhYWmFOdTJPRnRCWkQyNExfM29MTVdReG1nUzRpNFRTTnQxeGFoUDJsTW1yR2R1LVU4bTUxeC1PdjZB?oc=5",
+      "published_at": "2026-12-23T08:38:57+00:00",
+      "published_date": "2026-12-23",
+      "summary": "Saudi Central Bank decision on SAMA bill offering البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "81aed20f983c6af5",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published_at": "2026-12-21T21:00:00+00:00",
+      "published_date": "2026-12-21",
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "domains": [
+        "Prudential & Capital",
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "66455065bbce9595",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Weekly Point of Sale Transactions - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPNkRTSXNDQmJrSUdQMXlIWndFVllBOHByaThhLTM5RVE3ZjVJQXBwNGltcnBqM3V2X3BVSThuUWpKeDRCUzJEOHduRmJzVkxLUHJaSGZtU2VKM2Rpd2xVRktyNl9RLWZDSloxV1doLTB6Sm1mRExyY3RlbWtJcUJTWTJBNEtSZHMtZFNRTXJIWVl0Y0hBNjNsTnJKNklUeDUyUjVGSk90eGVpOU9sclh2UmNZSWJJeXBkMVAxSU9HVmVWMHVtUmQtR2JCblVDbk1HU3llekdhU1dURU9EQ2FsT19ub0xVT2FVeEdneU1GV25Fc0hNRklsTzZ5SWpfV1daUVFTVEhDdkh2LTJTOGtvZzhtSVRxWE5yRFJhSVB4QjBxTXB1d0NWRURZcndEQ2Nt?oc=5",
+      "published_at": "2026-12-21T14:46:54+00:00",
+      "published_date": "2026-12-21",
+      "summary": "Weekly Point of Sale Transactions البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "42deb5bbcaf80b34",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "Anneli Tuominen: Interview with Handelsblatt",
+      "link": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+      "published_at": "2026-12-21T13:00:00+00:00",
+      "published_date": "2026-12-21",
+      "summary": "",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "132b8da704af4cf4",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "link": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261221~7e49db3370.en.html",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "published_date": "2026-12-21",
+      "summary": "",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "ee313d648e0f9df1",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB Treasury Bills Oversubscribed - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdlFMRWM1eVFnbUVnOVdHcDZieUNZbjZ1Mlp3eUZBS1RNVHZXaGdyWlhuMGZfUGwxMktHc1lsVEExTmFaZDhMUWFVd3ZXZnFOTG5NV3IxLTFIc2xxeUowNEcxaUpFOXRpQUgxQkZVdWJLYXZkMnJ6WElXUWdaNlU?oc=5",
+      "published_at": "2026-12-21T10:58:58+00:00",
+      "published_date": "2026-12-21",
+      "summary": "CBB Treasury Bills Oversubscribed Central Bank of Bahrain",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "df7ef8526dd6c162",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Stablecoin 101: a sectoral analysis across regulatory regimes",
+      "link": "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "published_date": "2026-12-21",
+      "summary": "When a dollar becomes a stablecoin it does not vanish; it lands on some balance sheet, and which one depends on what the issuer is allowed to hold against the token. In this paper we follow the issuance of one stablecoin through the balance sheets of households, banks, dealers, money market funds, the treasury and t...",
+      "domains": [
+        "Digital Assets & FinTech"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "8bf0ad8ca0321811",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Speeches - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPR21NS3BibXp4SFVURlVhZ0l4SnlmUnlubjd1eVVsZzBBVkJ1NEYzcTlRREg3bkpBcUlDVVUwUGkxRnVBUDE5VVlxSGtBMDJBSkcxbWVpaTFzSTZnVVp5UHVFMVBjRmJxWEJzUF83MFdIOU5DQmx5TjZiUFhpQjVEQkJ2Zm5aeVdUM2I1ZHpaVXlBZ2ptZHdIY3IzYndxZGdTUXZwRy00Y0dMWDhiWEhTZDI0Zmt3bTBFYnVhaDR5MXlDT01fRUdwRmhUU2piWTJXb1pKcXRjTWQydXZ1TFRXWW9GYlJ6d3RMVDVweS10TFJ0aGJaLWtDVFNHQWJjWExlNlY0NzUwUnZCNjctWlNUS2d5N3B4dWs?oc=5",
+      "published_at": "2026-12-20T23:34:02+00:00",
+      "published_date": "2026-12-20",
+      "summary": "Speeches البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "3544f514ecd35d9a",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Qatar Central Bank Issues Regulations on Qatarization in the Banking Sector - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RNDRFYkJQQjhwSXZuMW9QdjNzZENqdks2NFFRR0dCUV90NTVPdDdIcnFUM1hYNHBYRl9ZWFYwYVJBZ2RZb095TWs4aHJLMVRHYzl0NjZnc0VMaVNueWc?oc=5",
+      "published_at": "2026-12-20T09:57:31+00:00",
+      "published_date": "2026-12-20",
+      "summary": "Qatar Central Bank Issues Regulations on Qatarization in the Banking Sector Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "f7e7c4eadda1dd4f",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Reverse Repo Rate - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQWXgxaEdJSkM0VVV0WmhUNE9JQ3E1SjBKdE5pMm1FeDN1b0ZNZ2JpdlByR2paTHF0ZFlEbS1vamJsUmpnN2hXSnhtZHgycHpCcjgxOUZ2am1xaXhoTnhHdkt6T2JFVS02Mks1OHphd2dFbkh4VTlKbHhDd1o4VnJvczlOclVTcG1PM1RZeHJsbTlvNHc1RXV1Um9mNWxsQUtQN0ZqOWNBbHo2SjJvbl9wamc5WG1NcWVtZHlfS3BDeGItTmFJc2lqU1E1WS1hUkk3b2lPVVpaTlQxSnJ2Mkp0d3ZGSVBOVDN3VWNCenV1Vk5tMlVpRHBMVUJ1OThjR25nRUh0UUpRMkJQYVdfN2ZEWGRsbVJTSXU2WFdBRTZNcXBfRVVJdUVOQjZxMTNuUGZtY3EwbG95LXJ0SFdmRFg1ZFJoYw?oc=5",
+      "published_at": "2026-12-19T07:15:20+00:00",
+      "published_date": "2026-12-19",
+      "summary": "Reverse Repo Rate البنك المركزي السعودي",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "5c488b764a7b9c8d",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Monthly Exchange Rates - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVEJUSXN3NVhQTnlvdXlhVGs4dWFPeWZXaW0wVWN1NV9VcFdaMjEyTXhGWW1Ubk4zc0lwaXhpUXNvWHFHUnMzU1h0b0l4SFM4V2hWWFktVFUwU1ZtMFlmaU1IcHBaNjE3NkEyRmZ3OWljTjlORU1Va282OHVkbE1acXFGQnp6SE5NR3hLcmI4dnQzSXJmdExNX3lHODBTemdyYTdzTkE5Um5Xd0NEd0pxd0xaRi1ON1VhMDZqb2JFRk5BTTJzNFZIVmNQNXhnajIzUW0xUk1ENGltaHlLT0NpejUwNDd5cjRnY3BhT3ZjSzhYXzZYek13dDZ5U1lHeDFubE1oZFZ6eG9PbGg4aFdNSjZHaVJuWXYtMUttbHZDMG1Gci1kR0RxeUYyMm5yaEo1cU11SGxOQzJ0OUp6b3Ruc2RoY25pSk5sQmJnbnprSS1DUQ?oc=5",
+      "published_at": "2026-12-18T21:42:26+00:00",
+      "published_date": "2026-12-18",
+      "summary": "Monthly Exchange Rates البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "03355b3afa5917de",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Exchange rates in a changing global landscape",
+      "link": "https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_date": "2026-12-18",
+      "summary": "The recent pickup in financial market volatility has coincided with a broad appreciation of the US dollar, following an extended period of calm in exchange rates.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "75cddfad19a4a851",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+      "link": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_date": "2026-12-18",
+      "summary": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "fb573bfb43a7382d",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published_at": "2026-12-17T20:30:00+00:00",
+      "published_date": "2026-12-17",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "9000d3ea70f2a440",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "Notice of Consultation Paper Release: CP 175",
+      "link": "https://www.dfsa.ae/news/notice-consultation-paper-release-cp-175",
+      "published_at": "2026-12-17T06:33:56+00:00",
+      "published_date": "2026-12-17",
+      "summary": "No Content.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "fd3d472a449b80f2",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Africa’s domestic debt markets: costs, maturities and responses to shocks",
+      "link": "https://www.bis.org/publications/paper-178-africas-domestic-debt-markets-costs-maturities-and-responses-shocks",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "published_date": "2026-12-17",
+      "summary": "African public debt has undergone a structural shift over the past two decades. Drawing on the African Debt Database, this paper documents how this change in debt structure has reconfigured sovereign risk.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "3fbed59e28c7f07e",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "What's in a name? Defining private credit",
+      "link": "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "published_date": "2026-12-17",
+      "summary": "Private credit has no commonly agreed definition. Each definition covers different borrowers, vehicles and investors, leading to estimates of private credit’s size ranging from $2 trillion to $40 trillion.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "91d8a9c743ce41cb",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "published_date": "2026-12-16",
+      "summary": "Finalising LIAC02/26 and other minor updates and corrections made without further consultation",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "d6893f1c1c50b1cb",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "Letter from Charlotte Gerken and Simon Dixon 'Findings from the PRA’s review of significant risk transfer (SRT) transactions'",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/letter/2026/findings-from-pra-review-of-srt-transactions-letter",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "published_date": "2026-12-16",
+      "summary": "Letter to chief financial officers of PRA-regulated deposit-takers, setting out supervisory considerations for managing risks arising from significant risk transfer (SRT) transactions, in light of the growing use of SRT for capital optimisation and credit risk management and findings from recent supervisory work.",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "1d7c24f67cd38347",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "ECB publishes supervisory banking statistics on significant institutions for the third quarter of 2026",
+      "link": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html",
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "bc09ee7b8da77bc3",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Who is funding the AI build-out and who bears the risk?",
+      "link": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "published_date": "2026-12-16",
+      "summary": "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet more than a sixth cannot be traced to a holder.",
+      "domains": [
+        "Cyber & Operational Resilience"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "fb5acfefacfc040b",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB Celebrates Bahrain National Day - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kdjdsUzlQRDRpSGFYU2pneDN6dWJZdWg4d1pJbWdhbXd5VS0wSVpGYWFPWnFtOGJQUXdOMk5OZEJIcjZBeTJIeUZ6Snk0QU90d3pmQlhuaW5VcW1RTHlULWtTRjNSZ3N1Wk5GeXVaYnJyblpMb2hUNDRRYms?oc=5",
+      "published_at": "2026-12-15T18:38:42+00:00",
+      "published_date": "2026-12-15",
+      "summary": "CBB Celebrates Bahrain National Day Central Bank of Bahrain",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "244abf3065400551",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Inflation, households, and central banks around the world",
+      "link": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_date": "2026-12-15",
+      "summary": "Which facts about households’ inflation expectations are universal across countries and demographic groups? Using homogeneous survey data from 32,000 respondents in 32 countries, we find substantial heterogeneity in inflation perceptions and expectations: older, male, and economically literate respondents report low...",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "a8ae1acde12e434f",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+      "link": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_date": "2026-12-15",
+      "summary": "The Basel Committee on Banking Supervision today published assessment report on Hong Kong SAR’s implementation of the Basel III credit and operational risk weighted assets standards. Hong Kong SAR was assessed as compliant, which is the highest overall grade.",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "81146105801ab34b",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB holds fourth Board meeting for 2026 - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVI5bTFQRGZMYXZ6NGRrejVWMFU5MXpSUnBneWRXT0RwYmRFcVdQa1U0ZE12ZWVDUUNFQjNaa01lM3RVU3pVSVQtNTNJVkZUR2U0d1BxT0lBSDhFMXN5dFlIWV9MaHlTZEQ5UGxuQXU1cjE0YW9VSllMN3RWa3Njd3BR?oc=5",
+      "published_at": "2026-12-14T10:34:27+00:00",
+      "published_date": "2026-12-14",
+      "summary": "CBB holds fourth Board meeting for 2026 Central Bank of Bahrain",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "0f87f0e32771d1ed",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "ECB extends temporary arrangement allowing banks to use ratings that assume government support",
+      "link": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "published_date": "2026-12-14",
+      "summary": "",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "805a2b172a052623",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "When a tariff announcement is not a trade shock: evidence from FX trading around the “Liberation Day”",
+      "link": "https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_date": "2026-12-14",
+      "summary": "We use event study methodologies to study how trading volumes across currency pairs responded to the 2 April 2025 “Liberation Day” announcement and whether the differences in trading patterns can tell us about the nature of the shock.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "034d8ac40019f573",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "SS5/24 – Funded reinsurance",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "published_date": "2026-12-11",
+      "summary": "Supervisory statement 5/24",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "384eac95d774bca3",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "PS23/26 – Funded reinsurance",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "published_date": "2026-12-11",
+      "summary": "Policy statement 23/26",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "0c40c6999c80674f",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB and ARRAY Innovation Sign MoU to Develop AI-Powered SupTech Solutions - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWMzdERHNzR3ZnVHUFBvQURQWkFoOXNzN1JGLVpQanVZTEVOa0RSektnelY3SUdJLUN2cVA0dlBDRXZPZ2g2OEVKTGNoQVhCbU43RW5xX2ZCYkJCUFZmdnlCYlBkUHpZX2xkWjNCSFJ3VHZXTVMyR0ZfenhBVGJJWDVUYWI5TzRfWkRhUGFYblZlUjNZb2w1Q1Bpb0VhNXphdko4dkYySFAyekhTVDZJ?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_date": "2026-12-11",
+      "summary": "CBB and ARRAY Innovation Sign MoU to Develop AI-Powered SupTech Solutions Central Bank of Bahrain",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "c80b9c5e0911a97b",
+      "source_id": "bis_fsi",
+      "authority": "BIS Financial Stability Institute",
+      "short_name": "BIS FSI",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "AI misalignment and the limits of market discipline",
+      "link": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "published_date": "2026-12-11",
+      "summary": "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives.",
+      "domains": [
+        "Cyber & Operational Resilience"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.664254+00:00"
+    },
+    {
+      "id": "7f306de807a0e457",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "The Saudi Central Bank’s Issuances of Purple and Yellow Gold - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GTjZSM2cyeDhxYnk5YzFQSVlnTWFqLU9ENmUtdlhtMmc1X3BlT25mcmdGSmo4aG44ellLeUVxUU44OVZhVFU0UXBTc3F4YkJwMXdTRnIwbVp5MlU?oc=5",
+      "published_at": "2026-12-10T17:59:09+00:00",
+      "published_date": "2026-12-10",
+      "summary": "The Saudi Central Bank’s Issuances of Purple and Yellow Gold البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "3bd273ee7e3c7e46",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "published_at": "2026-12-10T16:45:00+00:00",
+      "published_date": "2026-12-10",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "a3d9f08610643e42",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "ADGM’s FSRA and Academy Sign an MoU to Enhance the Financial Centre’s Compliance Ecosystem - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS21Id2x4eFFxSE03ZWFDUkZHS3lfYTgzZWVINW1weUpwLXl3OUNaY0NQQVN1SjBnc3V0VndHSzFueHU2aXFqaEljRjEzMmZ1N1JmLXY1LTZieTM1a2VpM3Q5SEwxR2l1TGNjV0lENmRkVk1lN1JRU2tLYlJWU0RURw?oc=5",
+      "published_at": "2026-12-10T15:02:09+00:00",
+      "published_date": "2026-12-10",
+      "summary": "ADGM’s FSRA and Academy Sign an MoU to Enhance the Financial Centre’s Compliance Ecosystem ADGM",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "5810c6a202d019df",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB’s Monthly Issue of Treasury Bills Oversubscribed - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNklaQXF2b05iRHVRVkZXZUI4RUFyNG5MZ3lfQTYtLV9iQkNSVENhcDVUMnFGZ2FDeEpRU1RYUDBRQXVsSVM3OEFOQVpFeG8tZmFPandZY0I4M1JsVFhWUnlqcnJLRkNnNmtTYVRIRWNsd192Umtsa0Rza01vRVBUV0lGRTVDaHprV292eGx4bG94X2lnMnc?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_date": "2026-12-10",
+      "summary": "CBB’s Monthly Issue of Treasury Bills Oversubscribed Central Bank of Bahrain",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "13b5e0b9cc803ee4",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "link": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261209~4b3031feee.en.html",
+      "published_at": "2026-12-10T07:00:00+00:00",
+      "published_date": "2026-12-10",
+      "summary": "",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "a7faa3666f44fa53",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "link": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+      "published_at": "2026-12-09T17:30:00+00:00",
+      "published_date": "2026-12-09",
+      "summary": "",
+      "domains": [
+        "Cyber & Operational Resilience",
+        "Digital Assets & FinTech"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "df7178aa967ccea4",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Qatar Central Bank Deputy Governor Participates in the Islamic Financial Services Board 49th Council Meeting - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9za2lDTDVua042R05KWjVtdzhkYmtMWWd0WTlkeEV4UXFYN1ZnWVdrVnh5VHVLTTI2SmJXTUJzNTBxeHFJaE90LTNxTlJpWXpUZks0VmFBQWh5ZkRsSTl6cnNRMA?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_date": "2026-12-09",
+      "summary": "Qatar Central Bank Deputy Governor Participates in the Islamic Financial Services Board 49th Council Meeting Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "8973022d06b2c35d",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB Raises Overnight Deposit Interest Rate by 25 basis points - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdERIUjUwVGNBaEMyZ2VJenhWbFA0cDV0VnVXdHVDUVA1anlLUkJGZGJXaXNTYnR3TlIwNlpHTHpYTDhfTjNheWtya1lVbGxWOVFOMVF0NzlEN3l2U2tTaHRJQkVPTWhLZXNySkNPYlFJVGt0elNlRS1vWkFTZlRtbEtEVy1Tb2pnLS1rUUkxTkdRMXpWb1I1dF9DeWRBZDhEc1E?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_date": "2026-12-09",
+      "summary": "CBB Raises Overnight Deposit Interest Rate by 25 basis points Central Bank of Bahrain",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "a2d8c4a9f36cdd53",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbkJjSU1TODh6dklTN1NsSENVNGt3ZHVQYkZjMmF6WjB5SWZvTVprVGtaQTRJQzNqVXd3NTVDWjIyckJPUjdHVERPMFZDTXRaYzhHNjlaN3ZUWng4THhmajI0b3BxYmpXcWtiVGI5WXhFTWV3R2VPQzJ1WEZ2cy1BVkQ4djlkb0NvS2pXbFVlRG9VUVMtUC1XWjZndFc2aFdncHF6TTZHNFlWQUxxZFFpaWlUS3JlVzNvbkdwSTZhOWd2dnhJMXJsMmJNQkFlaXI3N3RzcVdMa2F6ajBBanZyVHQwRWljTGVWeGVWM1c4cHk4QzBKaVJn?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_date": "2026-12-09",
+      "summary": "ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intelligence (AI) Companies ADGM",
+      "domains": [
+        "Cyber & Operational Resilience",
+        "Consumer Protection & Privacy"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "e98eca4f3141f0b6",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "CP18/26 – Depositor Protection and further Financial Services Compensation Scheme (FSCS) related policy changes",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/depositor-protection-and-further-fscs-related-policy-changes-consultation-paper",
+      "published_at": "2026-12-08T10:00:00+00:00",
+      "published_date": "2026-12-08",
+      "summary": "Consultation paper 18/26",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "c724071de47218db",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB Governor at the Third Edition of FS Horizons: Artificial Intelligence to Unlock Growth Opportunities in the Financial Services Sector | CBB - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYXRmWUtKa2FnNnBjNXFkZl9QaUFlb29OV2ZZMGxMV0hLY3RHS0RRRTFOQ0VlcFBubTBPR2hMd0FUclFnVENUVlJoMzFuNXFkdGlTSkFfM0RBU3diUXdvZFRjeFNGOWdjQlRySm1Da25aOThyM29jRkYwZWM2b2lNTDJkZ3VDWHVkc2lXV3lhWkdjMkk2SkVFb3c2WF90SW1SSERGbmwwTlQ4WVpLV0R4WXppNUhqSkMwUFc5ODZxMVhMbEh5SmtPSVFJcUZ5dkhUVjJ1NmxJWHoybzVSR2xPQXFUNkxiZXdKQVJHSUQ4NERmaDN1LTFFeE5BcHNYRm5YVnB3?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "published_date": "2026-12-08",
+      "summary": "CBB Governor at the Third Edition of FS Horizons: Artificial Intelligence to Unlock Growth Opportunities in the Financial Services Sector | CBB Central Bank of Bahrain",
+      "domains": [
+        "Cyber & Operational Resilience"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "57929a4f8d615cde",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "Regulatory Enhancements by ADGM’s FSRA to Support Financial Centre’s Growing Funds Sector - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPem14QTlKWE0yTW5iS0ZwN2d1U3hzcEtmemR4c3NzdDZNMjFPY0xvZFZYY2UzVV9sN21pY3pKWl85aXN1djhiamEzMkM1cEoyeHBESzBDRkNTeEdWTEM2RzM4bV9EVDlIREtfeEVVVWE5bGw4U3FMaDV5eGs2MnNTbkdHMWRBNmJ1amtjdm1yT25DZ3dUMG1vZnBuSEVobU1VdFMyM041MGF3dWNFV0I4Z0NjUDlTNElPWHhvOXJpLTd1T1l6RmMw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "published_date": "2026-12-08",
+      "summary": "Regulatory Enhancements by ADGM’s FSRA to Support Financial Centre’s Growing Funds Sector ADGM",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "7b391fc7e09b4b5c",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+      "link": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "published_date": "2026-12-08",
+      "summary": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision The Basel Committee has published a targeted review of the Principles for Sound Liquidity Risk Management and Supervision. The proposal draws on the relevant inputs and insights the Committee has identif...",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "87b7810633374b5a",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "Claudia Buch: The future of money and finance in Europe",
+      "link": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261207~701f447c30.en.html",
+      "published_at": "2026-12-07T15:45:00+00:00",
+      "published_date": "2026-12-07",
+      "summary": "",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "f6d0df2754b54c6e",
+      "source_id": "cbb_bahrain",
+      "authority": "Central Bank of Bahrain",
+      "short_name": "CBB",
+      "jurisdiction": "Bahrain",
+      "region": "GCC",
+      "title": "CBB Sukuk Al-Salam Securities Oversubscribed - Central Bank of Bahrain",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWDJJSjZkMWZjWl9Uc2t5aEVLZDJDM3N1QjNJNkV3OFRJZThFUmZfMDNIUUpVUnFIYlAteEJULVBraHdOU3lrUEEwT2lQemw4U2JBc2FiUWRMc2tYNXJ2S1VtV1hVeHY0Rk9PYy1Rd04wR2JVcHQ0MVFnb0I4WTVmNUpEVktvOV9mbGd4Yg?oc=5",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "published_date": "2026-12-07",
+      "summary": "CBB Sukuk Al-Salam Securities Oversubscribed Central Bank of Bahrain",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.706532+00:00"
+    },
+    {
+      "id": "65fbc6e22401c343",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+      "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "published_date": "2026-12-03",
+      "summary": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
+      "domains": [
+        "Digital Assets & FinTech",
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "8ff9735b89bd18c8",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Nafath App - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMitwdBVV95cUxNZkxSWDI3R0tuOVpVVllKM1ItdjVrVlo5M3VkNUdNUk41djNDalRidldPRm8teFdQN1gzNkl4czVHUEtBSkREbDRWaGNybGYzSW40UFhZWHpTdVljR3YyMXpxUGdIX1RWalNmQlpnem40UDFQVnBaUkNGclJyRThmcmMzWFdKdENLU0xXUkhsc01DVU9VOFFEcFZOZ0tVNnRCSWZqNjdlLW42aUZXanhXQkxTTlhLWjhSeTkyZmZucWRCaUtmQWZBdFA1WFdYaW50ZmNjYTZIUlFKMWE5WlNISmNtQ2g2SGQ2WlF5a3V1a3Z3eGllRWU2RXJWS2FxdDBfWXVtYVJSQjJxYVVUemVkOG9Vb2RFal9rVHVYNGt1QWVHVjhRQV80T20xRGgwWEpxUzJJQmUtb3MzNkdyTjZYZ2N1c3VMdWc2dTlvTS1TMWEtLXF2Q2NzMzhxNDBIZDN2YTRVa3VUa1ZlenFUMndLZVRHN051RTdSSm9qUHRNQlFqcVZkSk9GS3ZseGVPMTdCMndNX2Z4NFlReTJpRnR2dmxCOEZJZlRRaEctTVpxeFNSUUtkS3U4am5Qc3lhd3ZjVWVaX21USHlJazRGR2ZVbG9PcXR1ZzJ3SmROcHpsR3VZOUhTU1BlY1JmTUlTS1kxOTBLdThRSjJGNl9HUU9OM2NnMXhtYmdkMG1Sbld2N0lmamNZVnA2eGRpbm9MallWNlhhNGtFdElnVGVZZFFla0pRcGlGSXdpUzduWlg1WEhXX1hKbmdpdlJPM0FFWGo5UjNwaG1qWEpiS1Y2alQ3MHRleFhVcExSWTlWRGx0bFdSeExFaEVjbDhXdl91Q0c5b3VFRENqdkpUVnY3TlI4RndqaER6Y0RMSnFPWkV4UWpuVU83NzdUS1dfMkFXTFFteERwbFFRbVlyRjFBQTNtWE9Vazc4WE5zOEVtbFdyamNxaFdXR3pCMjgzQVVkZWppeEcycHFRSzFVUjZRRlRpME01dkZsNm9XQVowYlg1TW9LOXBIMWRSb1huUVdFMXQ4dHVqNnR4NjUyZ1Z1Y3V1dHRzb0tsSUdaTkMtQVA4cFRjSzMxc2NRTDl6RGxMNGRUTDdXdHdySnlMOHZZdjJQWWdJeEVFNmV3YmwyVDQ4QVBIRnlyb01GRkZ4V3hPWVYwV0hIREc0b0swSGNUMjc2UW9VNzZYd1d2MzBudGJxWGh3bGpPQ0VFNjVUXzNoX1lvOHRwRDl6RFc0cWpUak5jYWVFNFJhMzQ?oc=5",
+      "published_at": "2026-12-02T01:13:59+00:00",
+      "published_date": "2026-12-02",
+      "summary": "Nafath App البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "612348d62f9c08a9",
+      "source_id": "ecb_ssm",
+      "authority": "ECB Banking Supervision",
+      "short_name": "ECB SSM",
+      "jurisdiction": "European Union",
+      "region": "Global",
+      "title": "Claudia Buch: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "link": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html",
+      "published_at": "2026-12-01T13:30:00+00:00",
+      "published_date": "2026-12-01",
+      "summary": "",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.509110+00:00"
+    },
+    {
+      "id": "3fb49290b7f81262",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "PRA Regulatory Digest – November 2026",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
+      "published_at": "2026-12-01T10:00:00+00:00",
+      "published_date": "2026-12-01",
+      "summary": "The PRA Regulatory Digest is for people working in the UK financial services industry and highlights key regulatory news and publications delivered for the month.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "1ea383a7b423d13a",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+      "published_at": "2026-12-01T10:00:00+00:00",
+      "published_date": "2026-12-01",
+      "summary": "Policy statement 22/26",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "bd067a5ff58703bc",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "Regulatory Update - ADGM FSRA Finalises Revisions to its Fees and General Rulebooks - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb29KbGc0eEdsamFvTDQ0NE1YX1phUU5WSVdMT3Q0bWNIRlFoQndUVkhiWUY4M3JwY216V3NyN1VYQlBGazROakRid3ZCTk1SNmt5eVhZNDBNbWp4bEdNclNiRmk2WlhYbGlabUE2Q3ZtUTVvemU2TUU0SFAxNEhpUVVkaUw4OEdCdnkzcm1RZEhUUnZjaTFVRGJvNGNtc3pKVFI4X19mUEZLTE9aSlJuZW9QMUcxc1lyUG1jdG1oMA?oc=5",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "published_date": "2026-12-01",
+      "summary": "Regulatory Update - ADGM FSRA Finalises Revisions to its Fees and General Rulebooks ADGM",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "5e9647f577ec69e8",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "Regulatory Update - ADGM FSRA Launches Consultation on Proposed New Capital Framework for Insurers - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUtvQ0dTMmQ0aG5PQmpQU2VPU0I3c2dHMEZFOG13R3cyZnI4LS16cFZ3MXhaMzRNNDhna0lVQTc2UVBIY3pXWXJxWWhBTVpSZXpBa1hxNHdyWHRKTU1MU2E0R3ZyR3FkOXNiNDBzWEk3eW5taXNteU9tMWpwRXIwT0pZSVdGOTFabENnS3dkWVVoQ00tVk9ySFp5eFN3NFYxUWZZaXBBNEotX1Y2YXJjVEhxLUxmR0UwZnUwNVpxWUlnZkVpRU9MOVVkVG1PelVuSzZn?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_date": "2026-11-30",
+      "summary": "Regulatory Update - ADGM FSRA Launches Consultation on Proposed New Capital Framework for Insurers ADGM",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "59242cce67dc4105",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "Bank of Palestine Global Secures ADGM Regulatory Authorisation Ahead of Planned Q1 2027 Digital Banking Launch - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZjZPLWI3SHZ5Z2p5TXpjZWgxaVJWeFEzX05COGJHSFl2WXBrU1lGTkxiMXMxcEw2OU1zc3BjeGxGWm5yMWNuNHRFLUFMQXlJVzg3NXJET05qa2M1UXYyLWIybWJWSXFwRTJFUnNIeERLTlIwYnJMSU50SWlISzRna3M0ckxaX0pjUU9VZV9wejU2eTRHZjhEYzZyeDZRbGYtT0szSFVLMF9BQjBjTmN5UEpKeXc2aFBwcXRLQ0J3Qk5vaDEydDJablJ0VmEyLU1Ld2duSE9kS2NtbmhjUGlBMGtoeklKZw?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_date": "2026-11-30",
+      "summary": "Bank of Palestine Global Secures ADGM Regulatory Authorisation Ahead of Planned Q1 2027 Digital Banking Launch ADGM",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "e2f4a4ed69114662",
+      "source_id": "boe_pra",
+      "authority": "Bank of England (PRA)",
+      "short_name": "BoE PRA",
+      "jurisdiction": "United Kingdom",
+      "region": "Global",
+      "title": "2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)",
+      "link": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis",
+      "published_at": "2026-11-27T10:00:00+00:00",
+      "published_date": "2026-11-27",
+      "summary": "The PRA disclosure of UK headquartered G-SIIs for 2026",
+      "domains": [
+        "Prudential & Capital",
+        "Consumer Protection & Privacy"
+      ],
+      "fetched_at": "2026-12-28T05:29:05.895265+00:00"
+    },
+    {
+      "id": "66b88af85b67bafb",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "published_at": "2026-11-25T20:00:00+00:00",
+      "published_date": "2026-11-25",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "850142e74c36c287",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "published_at": "2026-11-25T20:00:00+00:00",
+      "published_date": "2026-11-25",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "dbbe5d9fb04056ba",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+      "link": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "published_date": "2026-11-25",
+      "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "1f642e369dfa6d9d",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Basel Committee discusses risks and vulnerabilities faced by global banking system",
+      "link": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
+      "published_at": "2026-11-18T00:00:00+00:00",
+      "published_date": "2026-11-18",
+      "summary": "The Basel Committee on Banking Supervision met in Basel on 18 November 2026 to discuss a range of analytical, supervisory and regulatory initiatives.",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "efe2a75f0586951f",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Agencies extend comment period for proposed third-party risk management guidance",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "published_at": "2026-11-13T21:15:00+00:00",
+      "published_date": "2026-11-13",
+      "summary": "Agencies extend comment period for proposed third-party risk management guidance",
+      "domains": [
+        "Cyber & Operational Resilience"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "30136907f4910553",
+      "source_id": "bis_press",
+      "authority": "Bank for International Settlements",
+      "short_name": "BIS",
+      "jurisdiction": "Global",
+      "region": "Global",
+      "title": "Appointments to BIS global payments standard-setting body and Consultative Council for the Americas",
+      "link": "https://www.bis.org/media-releases/20261110-appointments-bis-global-payments-standard-setting-body-and-consultative-council-americas",
+      "published_at": "2026-11-10T00:00:00+00:00",
+      "published_date": "2026-11-10",
+      "summary": "Bank of Korea Governor Hyun Song Shin appointed Chair of the Bank for International Settlements (BIS) Committee on Payments and Market Infrastructures (CPMI) for a three-year term from 1 November. In addition, the Board of Directors has extended the term of Tiff Macklem, Governor of the Bank of Canada, as Chair of t...",
+      "domains": [
+        "Digital Assets & FinTech"
+      ],
+      "fetched_at": "2026-12-28T05:29:03.806884+00:00"
+    },
+    {
+      "id": "79c0d681c9ab97ba",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
+      "published_at": "2026-10-02T20:00:00+00:00",
+      "published_date": "2026-10-02",
+      "summary": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "3193e659e6d3b182",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "Notice of Amendments to Legislation: October 2026",
+      "link": "https://www.dfsa.ae/news/notice-amendments-legislation-october-2026",
+      "published_at": "2026-10-01T14:23:47+00:00",
+      "published_date": "2026-10-01",
+      "summary": "No Content.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "49af0246a0a464e2",
+      "source_id": "fed_bcreg",
+      "authority": "Federal Reserve Board (Banking & Regulatory)",
+      "short_name": "Fed",
+      "jurisdiction": "United States",
+      "region": "Global",
+      "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
+      "published_at": "2026-09-30T13:00:00+00:00",
+      "published_date": "2026-09-30",
+      "summary": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
+      "domains": [
+        "Prudential & Capital",
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:04.933685+00:00"
+    },
+    {
+      "id": "43637fb88456a640",
+      "source_id": "cbuae",
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "title": "Quarterly Economic Review - مصرف الإمارات المركزي",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNVJ0aGVManlVVFlXTFh3MWFmdG1mY0NHSlg1NmpTd21HX19ieUplNHVYaVlHNVlMTUZNcE1SbGp3R2FteXViblBYeS1XdWhhR2o4WVhPU2JwVll5MTBYS0VQYVI?oc=5",
+      "published_at": "2026-09-30T09:04:09+00:00",
+      "published_date": "2026-09-30",
+      "summary": "Quarterly Economic Review مصرف الإمارات المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.142507+00:00"
+    },
+    {
+      "id": "4a12bfe39cee3365",
+      "source_id": "cbuae",
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "title": "CENTRAL BANK OF THE UAE ANNUAL REPORT 2024 - مصرف الإمارات المركزي",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkZy1QTkROYnZmTlZfbGZnYnBYYl9SZTFfa3ZaS0Y5M0M1RHpmQWNSU1dnLWRvcFdJNXdsT3pfbVlLbTJTVFhxb3IyN2Q3cU10R05USWVraUVUeElNVmZnSUdtalRwUmg1RWtCajJETHY5LUhMYm5Rdw?oc=5",
+      "published_at": "2026-09-29T05:58:12+00:00",
+      "published_date": "2026-09-29",
+      "summary": "CENTRAL BANK OF THE UAE ANNUAL REPORT 2024 مصرف الإمارات المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.142507+00:00"
+    },
+    {
+      "id": "7d76527a810c913a",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "DFSA Chief Executive Mark Steward appointed Vice Chair of the International Organization of Securities Commissions’ Growth and Emerging Markets Committee",
+      "link": "https://www.dfsa.ae/news/dfsa-chief-executive-mark-steward-appointed-vice-chair-international-organization-securities-commissions-growth-and-emerging-mar",
+      "published_at": "2026-09-23T05:14:41+00:00",
+      "published_date": "2026-09-23",
+      "summary": "",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "d83b55dc6dcbbc2c",
+      "source_id": "cbuae",
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "title": "CBUAE Raises the Base Rate by 25 Basis Points - مصرف الإمارات المركزي",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2FvTjVMWUh5ZXZ0NlNxMnlzVmNfT3N5SnoyYVZpeWd0ZFNEVzJaampCVDkxZnV1YVNRZFF5emVRa2JzcXluamtUVkQzSWN3OFR1a2c2T1d5anRNMHZ5UWVTYUdMVEZodnVXbkpDRFRENnJVMlczYUQxRGU5RDFhMEVkY0xBZGdNU2ZLVlhZZk5WaFFq?oc=5",
+      "published_at": "2026-09-16T07:00:00+00:00",
+      "published_date": "2026-09-16",
+      "summary": "CBUAE Raises the Base Rate by 25 Basis Points مصرف الإمارات المركزي",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.142507+00:00"
+    },
+    {
+      "id": "e2b284b68fa84c83",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "Central Bank of Kuwait: CP Introduction - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FZ2dxRG9WS2ZTWmFPSXQyWl9PMTZ5Q2gtbVZ3X3hBUFZ0d1NCWXNaZ3o5c3duSkRaaXppd1pqX3MxaER1UGlwWHBCdEZhdTlWWDJsQUJnRmtzdzFfTVNlcDRGTnlTUVVhc1ItbFBQUzF0S2wwbzl0Y21PY2p0Zw?oc=5",
+      "published_at": "2026-08-25T10:42:48+00:00",
+      "published_date": "2026-08-25",
+      "summary": "Central Bank of Kuwait: CP Introduction بنك الكويت المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "709c552ce372277d",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Qatar Central Bank Releases the 2025 Annual Report - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVS1TdjFRUHNMVl9GdFphZzhMSDA2TXRVWTBEcnkzWHlLTDg0RlRQTmx4cmY5UkZWMEVFUVNEeVB5RWdkWWpOVWJYSGRfV0F3VkxCa1BVS2tPZ2c?oc=5",
+      "published_at": "2026-08-20T11:25:32+00:00",
+      "published_date": "2026-08-20",
+      "summary": "Qatar Central Bank Releases the 2025 Annual Report Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "650bb93918a92a96",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "Ministry of Economy and Tourism, Capital Market Authority, and the DFSA launch first joint Quality Management audit inspections to strengthen capital markets financial oversight",
+      "link": "https://www.dfsa.ae/news/ministry-economy-and-tourism-capital-market-authority-and-dfsa-launch-first-joint-quality-management-audit-inspections-strengthe",
+      "published_at": "2026-05-06T08:16:50+00:00",
+      "published_date": "2026-05-06",
+      "summary": "No Content.",
+      "domains": [
+        "Prudential & Capital"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "dff3c3e44ff4166e",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "DFSA announces temporary regulatory relief measures to support the DIFC financial services community",
+      "link": "https://www.dfsa.ae/news/dfsa-announces-temporary-regulatory-relief-measures-support-difc-financial-services-community",
+      "published_at": "2026-04-09T10:30:00+00:00",
+      "published_date": "2026-04-09",
+      "summary": "No Content.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "543ebeef214a7618",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Qatar Central Bank Assesses Resilience of the Financial Sector and Announces Pre-emptive Support Measures - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDBZbk5HaWhrYlZ1ZUlMX3dOZDR6T1NkbWRyeFk0djFLWUlIUUlxUVRnak0wbHR4bkhuSE1aRDdiV3UyNW5IM28zMUlNMHNnTTE2UGd1Z0VESTczQkx0WGQ0UmFNVjVlckU1S2d0WEoyLXFnMEgwbEF3UV9hcVlkUTZDYw?oc=5",
+      "published_at": "2026-03-30T07:55:33+00:00",
+      "published_date": "2026-03-30",
+      "summary": "Qatar Central Bank Assesses Resilience of the Financial Sector and Announces Pre-emptive Support Measures Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "7d2fa49372e3b17f",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "Notice of Amendments to Legislation March 2026",
+      "link": "https://www.dfsa.ae/news/notice-amendments-legislation-march-2026",
+      "published_at": "2026-03-05T10:58:00+00:00",
+      "published_date": "2026-03-05",
+      "summary": "No Content.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "4b0b56f55ec330e8",
+      "source_id": "cbuae",
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "title": "Central Bank of the UAE - مصرف الإمارات المركزي",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUG80cWZWelRoTHZTNGF2Y1NYRlJ0NTIySmYyWXlFbGU4am4wYlozcnVRQ241Rk1zRlRmandBOV91b2lCV3YyZ3RhWkpuMWt0cXlQekVUQjk1YVIwbEF3VktJd3FkLWpYVUtXLVBzSmQ5UmczUmRyOTVCOXN6b002YWxvY09qWm96T2ZNTzBOMlVVX0tBZmpfRm9sdWRKdWl3Uk5vOW9nMEJtNlhyVWhqeHQzYWZjQnFWY3NqREx4TGJ4SGx6TlFfQlA1bmhzaWZ5UDVNcFRxaVhWRy1WY2JOQ2h3V0xIQWpJMi1lOEhZNDd6bVZlSHZKYw?oc=5",
+      "published_at": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "summary": "Central Bank of the UAE مصرف الإمارات المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.142507+00:00"
+    },
+    {
+      "id": "410300345178d180",
+      "source_id": "cbuae",
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "title": "Guidance Note on the Consumer Protection and Responsible Adoption and Use of Artificial Intelligence and Machine Learning by Licensed Financial Institutions in the U.A.E. - Rulebook CBUAE",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFZkbUdnM3VuTENLTzVBM3BzOGk4WlBjSk8wYWp5TkN5RkwtUFpwblNBWlBUUnBmdEhTNkZnYkVYN0g2cWdQNDhPc0xUbjFJTzBiQjhEN2R4V3dQVWdQOVNjTGlWUU1VdVI4V1FaVlBRZFpNSGFnZGd5QTM0TEtmdE5BN1FSY1FGMTFsSjU1cm5oUGxFVGdXaDdvdXdJVmgwRkpoLTdsMjJsSlE5bTJMbGM5QWhsUUN0NmUzMVVFeDNSU1Z3cDhpNTR4TzltS00?oc=5",
+      "published_at": "2026-02-15T00:39:28+00:00",
+      "published_date": "2026-02-15",
+      "summary": "Guidance Note on the Consumer Protection and Responsible Adoption and Use of Artificial Intelligence and Machine Learning by Licensed Financial Institutions in the U.A.E. Rulebook CBUAE",
+      "domains": [
+        "Cyber & Operational Resilience",
+        "Enforcement & Licensing",
+        "Consumer Protection & Privacy"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.142507+00:00"
+    },
+    {
+      "id": "7f7b25f40c94302f",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "LSMSAppPortal - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVSmdsWnBxYWc5U3JkZV9Gd00yRUlzNDlNcXhMU3BQVml2UF83ZTFIdGFRbVJ5bDRGbXB6VkJOTnREUTNwcnlSOF9qbGR5TU1jeW4tT2FB?oc=5",
+      "published_at": "2026-01-09T11:05:11+00:00",
+      "published_date": "2026-01-09",
+      "summary": "LSMSAppPortal Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "38cc06f3cddcf428",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "10.12.25 | Press Release | CBK Cuts the discount rate by 25 basis points to 3.50% - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMzdlcS0xQkpuc1RIZzJCVHZtb19jcV9fdEUtSkQ3TTBCd2IxMnRxZWg0c2dudjJmT2RRMzhoa0dtRU1TbWZGcHR3UzFlaGFKR3NpcFRZQjIxNFlidjJYQV9nQURQcGY3QTFhVEZENXM3ckY5RGtsbzNHbGVaaDMwU3h0SlU3YlVpODJRWEFsX0JjMkZCVHRZRTNKTnZIQTBXN1o3bXhfR05LUElVWWh3U3FoOUhNVDFfVHNPNXFfczdaVjUxN2VQVmlqNmZ4QTFvdlhSdWkwMlVqYUM0NFdxNS15S3VuRF8tUFNVRQ?oc=5",
+      "published_at": "2025-12-10T08:00:00+00:00",
+      "published_date": "2025-12-10",
+      "summary": "10.12.25 | Press Release | CBK Cuts the discount rate by 25 basis points to 3.50% بنك الكويت المركزي",
+      "domains": [
+        "Monetary Policy"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "c8ddc7be6aa44910",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "CBK Launches the Cyber & Operational Resilience Framework for Local Banks and Financial Institutions - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQM0VtenR1RE4yYldQcVMtTlViREF4TUQ0TGNybXhOUmhiODh2WHcxMGU5MVV3Skg2TXE0ZmlZMG5QdF9wckpVY2ZoQzA2QVU3YXAzSDhnaDlXMDl5c0t5MkRrVm1KT3lTRlpCbWJ5ZENDRWpLOWFEX2UwRUFYS0U1WEhuRXM2bzhzRVUyNGRNTXZXTFloaG03bDQzNldEaTBmTnpnX0xJcWIxR2dQMDVqSFFNMXFWd3NGV3dJVkc1enQwYmZyUko3Yndzemt4a0REZ0hKRFdRU2NzNVhXbnBWY0RoQV9Qa2lrZENzT19WVHJlUEhPV0NBQ0dZdVdSZ2oyTXpMN1JudUt2bFE?oc=5",
+      "published_at": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "summary": "CBK Launches the Cyber & Operational Resilience Framework for Local Banks and Financial Institutions بنك الكويت المركزي",
+      "domains": [
+        "Cyber & Operational Resilience"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "9b7da548d6f00a88",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Qatar Central Bank Bills issued on Thursday, 30 October 2025 - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQ0U2TllHWHhuQ0l1SzhiMTZfLWFjczh0Wk5YQlV4dGFqVENpQWl0enFzRkN5dDktV3hsNERRWWtDcEw4ak5LT05WRVZ6WlRjTHlkdTV2VWo4YlU?oc=5",
+      "published_at": "2025-10-30T07:00:00+00:00",
+      "published_date": "2025-10-30",
+      "summary": "Qatar Central Bank Bills issued on Thursday, 30 October 2025 Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "f422ba41d4673677",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "13.10.25 | Press Release | CBK Issues the 53rd Annual Report for the Fiscal Year 24/2025 - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVBiMENSTTRDWmc1dFRrV0Q4WS1PM2hFclUxeEN3cUZFNUdnYk55SjAxZDk4VmFDWFZ0blBWQm0tbFp6b01iSnowWVl5MHFZY09yQkgwMHVuTTVYQW15Z1hfREZ4MW96WnNEWGMzZDVlTlROSF9LQU16TTMtblE4OW1lUFlUN1l2THJDWjZVODk4RzVvQ1h6QWktWGtWTEtLLUpzaE4yUXo5TXFqOUNUUlI4UUtyMkE2bVIxMmRoaWZhUmVtVFQ1RWticzc4ZnVvdURiYTV3Sm1EQWZ6WTBWQWItYVZlMjZhWGVscVY0LW1GYk8tcDZZ?oc=5",
+      "published_at": "2025-10-13T07:00:00+00:00",
+      "published_date": "2025-10-13",
+      "summary": "13.10.25 | Press Release | CBK Issues the 53rd Annual Report for the Fiscal Year 24/2025 بنك الكويت المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "88ec253a53682528",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Qatar Central Bank Governor Meets with the German Ambassador - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmNZWUJJSkNhUG1yU2RqY3Fva0YxOEZYTGRFSWYwSEF2aC1lN0RxczNTUHFscXhRdW9yYjlJaWpUTmFsVzNzWUtQeFhxRFlCQV82ZGlib2RhdzlVY1l4WmVVVXlsTEkxRXZubGpMUUFHVktmZTNyYjBHYTlYc2N5ejFqVE8yV1Bo?oc=5",
+      "published_at": "2025-07-09T08:47:21+00:00",
+      "published_date": "2025-07-09",
+      "summary": "Qatar Central Bank Governor Meets with the German Ambassador Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "17d9af7535b2d946",
+      "source_id": "qcb_qatar",
+      "authority": "Qatar Central Bank",
+      "short_name": "QCB",
+      "jurisdiction": "Qatar",
+      "region": "GCC",
+      "title": "Untitled - Qatar Central Bank",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3BGeExZVXdJejdSb1V1QTEzVXFVR3pMbFVBS0gxQ2Vqb2hzeVBSVzU0d1FEZHVOZzgtdU16WnMxWThxZTdyYTU1eVRvd0xBZmhRaFdhdHdOb1JncUJDaUZORENZWU1iRU01bVh1RWk5RUl6UnAwcFZzR3hCdHIyNklqZGlLcU1HZnBzdzhNRzE1YW1iaDNndE85WC0?oc=5",
+      "published_at": "2024-09-05T05:49:39+00:00",
+      "published_date": "2024-09-05",
+      "summary": "Untitled Qatar Central Bank",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.189348+00:00"
+    },
+    {
+      "id": "1e40bd42666d3d01",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "consultation paper no. 7 of 2024 proposed regulatory framework for the issuance of fiat-referenced - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUlxVUo5Ni1kOU96akRkT0FuZ3dRRDdWWHJ4eWVkOFZrX0NianQ1ZnJfSXlEc0ZwZmRESG5JUHZjbmJTbmYxSm5DT1dCRi13SUhUQVhoelJlUzFadndQV1RGR3prSDkycTRFalBiN0E3X0c3bWN3cFREckIwSlpTdDNVMHVNSWxVcTBVaWNkV1djeXlYLU8tQV9VU1BROVgxczdRcjk5bk9pblUxZnRWWE1YMA?oc=5",
+      "published_at": "2024-08-20T07:00:00+00:00",
+      "published_date": "2024-08-20",
+      "summary": "consultation paper no. 7 of 2024 proposed regulatory framework for the issuance of fiat-referenced ADGM",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "bd58de56fa3db556",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "Notice of Consultation Paper Release",
+      "link": "https://www.dfsa.ae/news/notice-consultation-paper-release-72",
+      "published_at": "2024-01-03T06:16:00+00:00",
+      "published_date": "2024-01-03",
+      "summary": "No Content.",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "d09653f58c45847b",
+      "source_id": "cbuae",
+      "authority": "Central Bank of the UAE",
+      "short_name": "CBUAE",
+      "jurisdiction": "UAE",
+      "region": "GCC",
+      "title": "CBUAE Introduces Framework for the Regulation of Short Term Credit Facilities - مصرف الإمارات العربية المتحدة المركزي",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXN3SHdZUE5JY0VsMzMyTkxjeVRrYWY4TVppc3NxM0VJemdsVUJhbWlzd1RwdnhSTDNndlpDY2IyYXpNekRmcFVqYzA3N3JPanVSMXVDc2g5a002d1VSZnhHNDctM1lpZkdWUkZGTzA3bi0yZFBoSjJvemZySmV2S2Z5R1Z4SXZXeURHU2pub09zbjlyT2JmeGRoS3RPQWhEam8wR2pTVFh6Y0Fuc1JBTnVtdzRUdXk4LU12ek1rOA?oc=5",
+      "published_at": "2023-12-27T08:00:00+00:00",
+      "published_date": "2023-12-27",
+      "summary": "CBUAE Introduces Framework for the Regulation of Short Term Credit Facilities مصرف الإمارات العربية المتحدة المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.142507+00:00"
+    },
+    {
+      "id": "ff8d618394ec45c6",
+      "source_id": "dfsa_uae",
+      "authority": "Dubai Financial Services Authority",
+      "short_name": "DFSA",
+      "jurisdiction": "UAE (DIFC)",
+      "region": "GCC",
+      "title": "The DFSA and the HKMA join efforts to accelerate sustainable finance across the Middle East and Asia",
+      "link": "https://www.dfsa.ae/news/dfsa-and-hkma-join-efforts-accelerate-sustainable-finance-across-middle-east-and-asia",
+      "published_at": "2023-12-19T07:35:03+00:00",
+      "published_date": "2023-12-19",
+      "summary": "No Content.",
+      "domains": [
+        "ESG & Climate Risk"
+      ],
+      "fetched_at": "2026-12-28T05:28:58.045298+00:00"
+    },
+    {
+      "id": "fe2ffd342fe0c2c5",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Saudi Central Bank Seeks Public Consultation on Draft Instructions for Practicing Finance Aggregator Service - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Ylh6bHBRUlZ5MHE2aGRnXzBWYlFsX0tQZjFoMTVSTk1RRXBmQkV1WS1iTnVzRkZnQnVjc0pBN2p4NmlpdVpFS1Y4X0h5OVpFYUZCZjFvYnVpbHZiUDRkQkpfT0VJYTBOaVRZc3o3Sk1nd3ZR?oc=5",
+      "published_at": "2022-12-12T08:00:00+00:00",
+      "published_date": "2022-12-12",
+      "summary": "Saudi Central Bank Seeks Public Consultation on Draft Instructions for Practicing Finance Aggregator Service البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:28:59.657103+00:00"
+    },
+    {
+      "id": "8289df68bebe575e",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "Central Bank of Kuwait: CBK Public Tenders - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HNjJsTUtZdGRmTlozWkZSNWRKbEZNMEppZ1NuVG5vSUpId0dsWFFiOVo4UFdiQmZNc3BMNTRWQlVjUVdkM0pJTW56Y2VCblVaOFk1T3otcDdZUW5MMTFnMnpVbw?oc=5",
+      "published_at": "2022-06-22T22:53:49+00:00",
+      "published_date": "2022-06-22",
+      "summary": "Central Bank of Kuwait: CBK Public Tenders بنك الكويت المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "1cf78eeaa61bfbb9",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "02.02.22 | Press Release | CBK Governor Announces Digital Banks Guidelines - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSnJTQ0tnR2VISk1teWRIX0ZMX2tMMTV5M1Z3TmFYOHloMEZjRkp6SXhnenVhTnRaX0N5TlF1NDdlcDlJQW5FR0hZVkVJbnprbG9HdW1lejZhODNfcWliaWFzcTlySHlBeWtwdVZwVVhKX0taT3N1ZVUxYUlXeFZXOFIxc3ZFNUdQbzFXRE1DNEFBR1dpakwwUWZJdVpHX25PazRJRlR1clhkdThXSi1rWDFzeEpFa1Q1MmFNUW82SWVrU3R3ckhQby00LUZIQU5rdTk4ZHRBWmtoSGdUbmgybWJWRFFrdw?oc=5",
+      "published_at": "2022-02-02T08:00:00+00:00",
+      "published_date": "2022-02-02",
+      "summary": "02.02.22 | Press Release | CBK Governor Announces Digital Banks Guidelines بنك الكويت المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "0f7a8e81cd56d6f8",
+      "source_id": "adgm_fsra",
+      "authority": "ADGM Financial Services Regulatory Authority",
+      "short_name": "ADGM FSRA",
+      "jurisdiction": "UAE (ADGM)",
+      "region": "GCC",
+      "title": "Announcements - ADGM",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DUWtsRm9HeHlTWlFwNjhxbGo4WDRNNWR0MWtRRWRmeFdIMWlpUmRmalBWN2xBYlJ6OG5FcGdEeHpOSnpud1dDYURVYzVNWWYxeUE?oc=5",
+      "published_at": "2019-10-27T07:05:10+00:00",
+      "published_date": "2019-10-27",
+      "summary": "Announcements ADGM",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:00.181376+00:00"
+    },
+    {
+      "id": "c5b3443555c0c4f4",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "Central Bank of Kuwait: Announcements - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGJNRlYxT3pQZkFEc3N2MXFtUUFzS0RLRnRWamZCSlZ3VGl3MXgtN1Q2cGUwdnVzTTM0LUdRdllJNDRQTUlZTzRkM0JmbWNvUXQ1bzYwd3FxWHhZU1pOTHRlS1RUNG9ORTNRWXlRUFNDcFpwNVZYWkpWVG9lMFU1RnEteG5PLUZC?oc=5",
+      "published_at": "2019-10-05T13:38:16+00:00",
+      "published_date": "2019-10-05",
+      "summary": "Central Bank of Kuwait: Announcements بنك الكويت المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    },
+    {
+      "id": "fe1f4d178c36efcc",
+      "source_id": "cbk_kuwait",
+      "authority": "Central Bank of Kuwait",
+      "short_name": "CBK",
+      "jurisdiction": "Kuwait",
+      "region": "GCC",
+      "title": "Central Bank of Kuwait: CBK Directory - بنك الكويت المركزي",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TVmJjNU43cXJ5Z2xEOHVZYlotWU5Td1kzQ3BOSjFsZ0VvWjNBOHFoNTl2alo1Qk9EU1dzajdtTUNZMlVGdlhHbGFSM1VINkxQQ0JYcC1rTGlYLUlCMThINjJ3V3lOckgxUUE?oc=5",
+      "published_at": "2019-10-05T13:31:04+00:00",
+      "published_date": "2019-10-05",
+      "summary": "Central Bank of Kuwait: CBK Directory بنك الكويت المركزي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-28T05:29:01.703109+00:00"
+    }
+  ]
+}

@@ -6,6 +6,7 @@ from cira.tools.doc_parser import parse_document_tool
 from cira.tools.audit_logger import log_audit_event
 from cira.tools.alert_engine import send_alert_tool
 from cira.tools.report_gen import generate_report_tool
+from cira.tools.regulatory_monitor import get_latest_regulations_tool
 
 ALL_TOOLS = [
     gap_analysis_tool,
@@ -13,6 +14,7 @@ ALL_TOOLS = [
     parse_document_tool,
     send_alert_tool,
     generate_report_tool,
+    get_latest_regulations_tool,
 ]
 
 __all__ = [
@@ -23,4 +25,5 @@ __all__ = [
     "log_audit_event",
     "send_alert_tool",
     "generate_report_tool",
+    "get_latest_regulations_tool",
 ]

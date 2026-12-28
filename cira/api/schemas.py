@@ -105,6 +105,16 @@ class AuditTrailResponse(BaseModel):
     total: int
 
 
+class RegulatoryUpdatesResponse(BaseModel):
+    """Response schema for live central bank regulatory announcements."""
+
+    updated_at: Optional[str] = None
+    feeds_active: int = 0
+    feeds_total: int = 0
+    announcements: list[dict[str, Any]]
+    total: int
+
+
 class ErrorResponse(BaseModel):
     """Standard error response."""
 

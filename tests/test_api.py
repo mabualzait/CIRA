@@ -70,3 +70,20 @@ class TestAuditTrailEndpoint:
         data = response.json()
         assert "events" in data
         assert "total" in data
+
+
+class TestRegulationsEndpoint:
+    """Tests for the /api/v1/regulations/latest endpoint."""
+
+    def test_missing_api_key(self, client: TestClient) -> None:
+        response = client.get("/api/v1/regulations/latest")
+        assert response.status_code == 401
+
+    def test_valid_request(
+        self, client: TestClient, auth_headers: dict[str, str]
+    ) -> None:
+        response = client.get("/api/v1/regulations/latest", headers=auth_headers)
+        assert response.status_code == 200
+        data = response.json()
+        assert "announcements" in data
+        assert "total" in data

@@ -26,9 +26,15 @@ from cira.api.schemas import (
     HealthResponse,
     IngestRequest,
     IngestResponse,
+    RegulatoryUpdatesResponse,
 )
 from cira.config import settings
 from cira.knowledge.ingestor import ingest_directory
+from cira.knowledge.regulatory_feeds import (
+    fetch_all_feeds,
+    load_stored_announcements,
+    merge_and_save_announcements,
+)
 from cira.tools.audit_logger import get_audit_trail
 from cira.logging import get_logger
 
@@ -184,4 +190,60 @@ async def audit_trail(
         date=date or datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         events=events,
         total=len(events),
+    )
+
+
+# ── Central Bank Regulatory Feed ──────────────────────────────
+@router.get(
+    "/api/v1/regulations/latest",
+    response_model=RegulatoryUpdatesResponse,
+    responses={401: {"model": ErrorResponse}},
+    tags=["Regulatory Intelligence"],
+)
+async def latest_regulations(
+    authority: Optional[str] = None,
+    region: Optional[str] = None,
+    domain: Optional[str] = None,
+    limit: int = 25,
+    refresh: bool = False,
+    _: str = Depends(verify_api_key),
+) -> RegulatoryUpdatesResponse:
+    """Retrieve the latest central bank and financial regulator announcements."""
+    feed_dir = Path("./data/regulatory_feed")
+    if refresh:
+        fresh_items, feed_status = fetch_all_feeds()
+        payload = merge_and_save_announcements(
+            fresh_items, feed_status, feed_dir=feed_dir
+        )
+    else:
+        payload = load_stored_announcements(feed_dir=feed_dir)
+
+    items = payload.get("announcements", [])
+    if authority:
+        auth_q = authority.lower()
+        items = [
+            a
+            for a in items
+            if auth_q in a.get("short_name", "").lower()
+            or auth_q in a.get("authority", "").lower()
+            or auth_q in a.get("jurisdiction", "").lower()
+        ]
+    if region:
+        reg_q = region.lower()
+        items = [a for a in items if a.get("region", "").lower() == reg_q]
+    if domain:
+        dom_q = domain.lower()
+        items = [
+            a
+            for a in items
+            if any(dom_q in d.lower() for d in a.get("domains", []))
+        ]
+
+    selected = items[: max(1, min(limit, 100))]
+    return RegulatoryUpdatesResponse(
+        updated_at=payload.get("updated_at"),
+        feeds_active=payload.get("feeds_active", 0),
+        feeds_total=payload.get("feeds_total", 0),
+        announcements=selected,
+        total=len(selected),
     )

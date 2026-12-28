@@ -1,4 +1,4 @@
-.PHONY: install dev test lint format run cli ingest clean docker-build docker-up
+.PHONY: install dev test lint format run cli ingest sync-regulations clean docker-build docker-up
 
 # ── Setup ─────────────────────────────────────────────────────
 install:
@@ -17,6 +17,9 @@ cli:
 
 ingest:
 	python scripts/ingest.py
+
+sync-regulations:
+	python scripts/sync_regulations.py
 
 # ── Quality ───────────────────────────────────────────────────
 test:

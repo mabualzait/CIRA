@@ -1,0 +1,44 @@
+name: Sync Central Bank Regulations
+
+on:
+  schedule:
+    # Run every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-regulations
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    name: Pull Live Central Bank Announcements
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch latest central bank & regulatory announcements
+        run: python scripts/sync_regulations.py --max-per-feed 8 --gcc-rows 10 --global-rows 8
+
+      - name: Commit and push regulatory updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/regulatory_feed/
+          if git diff --cached --quiet; then
+            echo "No new regulatory updates to commit."
+          else
+            git commit -m "chore(regulations): sync latest central bank announcements [skip ci]"
+            git push
+          fi

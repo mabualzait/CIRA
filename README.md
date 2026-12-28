@@ -5,15 +5,15 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
 [![LangGraph](https://img.shields.io/badge/LangGraph-0.2+-green.svg)](https://github.com/langchain-ai/langgraph)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg)](https://fastapi.tiangolo.com)
-[![Azure](https://img.shields.io/badge/Azure-OpenAI-0078D4.svg)](https://azure.microsoft.com/en-us/products/ai-services/openai-service)
-[![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black.svg)](https://ollama.com)
+[![Sync Regulations](https://github.com/mabualzait/CIRA/actions/workflows/sync-regulations.yml/badge.svg)](https://github.com/mabualzait/CIRA/actions/workflows/sync-regulations.yml)
+[![CI](https://github.com/mabualzait/CIRA/actions/workflows/ci.yml/badge.svg)](https://github.com/mabualzait/CIRA/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active%20Development-brightgreen.svg)]()
 
 ---
 
 ## Table of Contents
 
+- [Live Central Bank Regulatory Updates](#live-central-bank-regulatory-updates)
 - [What is CIRA?](#what-is-cira)
 - [Key Capabilities](#key-capabilities)
 - [Architecture Overview](#architecture-overview)
@@ -52,6 +52,48 @@
 - [Contributing](#contributing)
 - [License](#license)
 - [Disclaimer](#disclaimer)
+
+---
+
+## Live Central Bank Regulatory Updates
+
+CIRA connects directly to **13 live central bank & financial regulatory feeds** across the GCC/MENA region (CBUAE, SAMA, DFSA, ADGM FSRA, CBB, QCB, CBK, CBO) and global standard setters (BIS, BIS FSI, Federal Reserve, ECB Banking Supervision, Bank of England PRA).
+
+A scheduled GitHub Actions workflow ([`sync-regulations.yml`](.github/workflows/sync-regulations.yml)) pulls fresh announcements **every 6 hours**, auto-classifies each item by compliance domain (AML/CFT, Cyber & Operational Resilience, Digital Assets & FinTech, Prudential & Capital, Enforcement, ESG, Monetary Policy), updates `data/regulatory_feed/`, and refreshes the live table below automatically.
+
+<!-- REGULATORY_UPDATES:START -->
+> **Last synced:** `2026-12-28 05:29 UTC` · **Active feeds:** `12/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
+
+### GCC & MENA Central Banks & Regulators
+
+| Date | Regulator | Jurisdiction | Domain | Announcement |
+|---|---|---|---|---|
+| `2026-12-23` | **SAMA** | Saudi Arabia | General Regulatory | [Saudi Central Bank decision on SAMA bill offering - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMibkFVX3lxTE5HcVQzRU5ZcjN1STdXdE5FRnJkejkxVUMxLW0xUzRWZ0VWdC1UdTNmdTZuNnhYWmFOdTJPRnRCWkQyNExfM29MTVdReG1nUzRpNFRTTnQxeGFoUDJsTW1yR2R1LVU4bTUxeC1PdjZB?oc=5) |
+| `2026-12-21` | **SAMA** | Saudi Arabia | General Regulatory | [Weekly Point of Sale Transactions - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMisAJBVV95cUxPNkRTSXNDQmJrSUdQMXlIWndFVllBOHByaThhLTM5RVE3ZjVJQXBwNGltcnBqM3V2X3BVSThuUWpKeDRCUzJEOHduRmJzVkxLUHJaSGZtU2VKM2Rpd2xVRktyNl9RLWZDSloxV1doLTB6Sm1mRExyY3RlbWtJcUJTWTJBNEtSZHMtZFNRTXJIWVl0Y0hBNjNsTnJKNklUeDUyUjVGSk90eGVpOU9sclh2UmNZSWJJeXBkMVAxSU9HVmVWMHVtUmQtR2JCblVDbk1HU3llekdhU1dURU9EQ2FsT19ub0xVT2FVeEdneU1GV25Fc0hNRklsTzZ5SWpfV1daUVFTVEhDdkh2LTJTOGtvZzhtSVRxWE5yRFJhSVB4QjBxTXB1d0NWRURZcndEQ2Nt?oc=5) |
+| `2026-12-21` | **CBB** | Bahrain | General Regulatory | [CBB Treasury Bills Oversubscribed - Central Bank of Bahrain](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdlFMRWM1eVFnbUVnOVdHcDZieUNZbjZ1Mlp3eUZBS1RNVHZXaGdyWlhuMGZfUGwxMktHc1lsVEExTmFaZDhMUWFVd3ZXZnFOTG5NV3IxLTFIc2xxeUowNEcxaUpFOXRpQUgxQkZVdWJLYXZkMnJ6WElXUWdaNlU?oc=5) |
+| `2026-12-20` | **QCB** | Qatar | General Regulatory | [Qatar Central Bank Issues Regulations on Qatarization in the Banking Sector - Qatar Central Bank](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RNDRFYkJQQjhwSXZuMW9QdjNzZENqdks2NFFRR0dCUV90NTVPdDdIcnFUM1hYNHBYRl9ZWFYwYVJBZ2RZb095TWs4aHJLMVRHYzl0NjZnc0VMaVNueWc?oc=5) |
+| `2026-12-17` | **DFSA** | UAE (DIFC) | General Regulatory | [Notice of Consultation Paper Release: CP 175](https://www.dfsa.ae/news/notice-consultation-paper-release-cp-175) |
+| `2026-12-15` | **CBB** | Bahrain | General Regulatory | [CBB Celebrates Bahrain National Day - Central Bank of Bahrain](https://news.google.com/rss/articles/CBMifEFVX3lxTE9kdjdsUzlQRDRpSGFYU2pneDN6dWJZdWg4d1pJbWdhbXd5VS0wSVpGYWFPWnFtOGJQUXdOMk5OZEJIcjZBeTJIeUZ6Snk0QU90d3pmQlhuaW5VcW1RTHlULWtTRjNSZ3N1Wk5GeXVaYnJyblpMb2hUNDRRYms?oc=5) |
+| `2026-12-10` | **ADGM FSRA** | UAE (ADGM) | General Regulatory | [ADGM’s FSRA and Academy Sign an MoU to Enhance the Financial Centre’s Compliance Ecosystem - ADGM](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS21Id2x4eFFxSE03ZWFDUkZHS3lfYTgzZWVINW1weUpwLXl3OUNaY0NQQVN1SjBnc3V0VndHSzFueHU2aXFqaEljRjEzMmZ1N1JmLXY1LTZieTM1a2VpM3Q5SEwxR2l1TGNjV0lENmRkVk1lN1JRU2tLYlJWU0RURw?oc=5) |
+| `2026-12-09` | **QCB** | Qatar | General Regulatory | [Qatar Central Bank Deputy Governor Participates in the Islamic Financial Services Board 49th Council Meetin...](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9za2lDTDVua042R05KWjVtdzhkYmtMWWd0WTlkeEV4UXFYN1ZnWVdrVnh5VHVLTTI2SmJXTUJzNTBxeHFJaE90LTNxTlJpWXpUZks0VmFBQWh5ZkRsSTl6cnNRMA?oc=5) |
+| `2026-12-09` | **ADGM FSRA** | UAE (ADGM) | Cyber & Operational Resilience, Consumer Protection & Privacy | [ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intellige...](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbkJjSU1TODh6dklTN1NsSENVNGt3ZHVQYkZjMmF6WjB5SWZvTVprVGtaQTRJQzNqVXd3NTVDWjIyckJPUjdHVERPMFZDTXRaYzhHNjlaN3ZUWng4THhmajI0b3BxYmpXcWtiVGI5WXhFTWV3R2VPQzJ1WEZ2cy1BVkQ4djlkb0NvS2pXbFVlRG9VUVMtUC1XWjZndFc2aFdncHF6TTZHNFlWQUxxZFFpaWlUS3JlVzNvbkdwSTZhOWd2dnhJMXJsMmJNQkFlaXI3N3RzcVdMa2F6ajBBanZyVHQwRWljTGVWeGVWM1c4cHk4QzBKaVJn?oc=5) |
+| `2026-10-01` | **DFSA** | UAE (DIFC) | General Regulatory | [Notice of Amendments to Legislation: October 2026](https://www.dfsa.ae/news/notice-amendments-legislation-october-2026) |
+
+### Global Central Banks & Standard Setters (BIS, Fed, ECB, BoE)
+
+| Date | Regulator | Jurisdiction | Domain | Announcement |
+|---|---|---|---|---|
+| `2026-12-21` | **Fed** | United States | Prudential & Capital, Monetary Policy | [Federal Reserve Board announces that its additional capital requirement for the largest and most complex ba...](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm) |
+| `2026-12-21` | **ECB SSM** | European Union | General Regulatory | [Anneli Tuominen: Interview with Handelsblatt](https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html) |
+| `2026-12-21` | **ECB SSM** | European Union | Prudential & Capital | [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261221~7e49db3370.en.html) |
+| `2026-12-21` | **BIS FSI** | Global | Digital Assets & FinTech | [Stablecoin 101: a sectoral analysis across regulatory regimes](https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes) |
+| `2026-12-18` | **BIS FSI** | Global | General Regulatory | [Exchange rates in a changing global landscape](https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape) |
+| `2026-12-18` | **BIS** | Global | General Regulatory | [Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as Euro...](https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central) |
+| `2026-12-17` | **Fed** | United States | Monetary Policy | [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its...](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm) |
+| `2026-12-16` | **BoE PRA** | United Kingdom | General Regulatory | [LIAF03/26 – Low Impact Amendments Finalisation December 2026](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026) |
+<!-- REGULATORY_UPDATES:END -->
+
+> **Run locally anytime:** `python scripts/sync_regulations.py` (or `python scripts/sync_regulations.py --ingest` to also index the latest announcements into CIRA's local vector store).
 
 ---
 
@@ -211,8 +253,8 @@ CIRA uses a **ReAct (Reasoning + Acting)** loop implemented with LangGraph:
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mabualzait/cira-agent.git
-cd cira-agent
+git clone https://github.com/mabualzait/CIRA.git
+cd CIRA
 ```
 
 #### 2. Create a Virtual Environment
@@ -1045,11 +1087,11 @@ The project is configured with:
 - [x] Docker + Docker Compose deployment
 - [x] Structured logging with structlog
 - [x] Pydantic Settings-based configuration
+- [x] Automated central bank regulatory monitoring & GitHub Actions live feed sync (GCC + Global)
 - [ ] pgvector production backend
 - [ ] ServiceNow GRC integration
 - [ ] Power BI connector
 - [ ] Web UI dashboard (React)
-- [ ] Automated regulatory change monitoring (scraper + alerting)
 - [ ] Multi-tenant support with RBAC
 - [ ] Kubernetes deployment manifests
 - [ ] Arabic language regulatory document support
