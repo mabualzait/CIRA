@@ -1,6 +1,6 @@
 # CIRA — Latest Central Bank & Regulatory Announcements
 
-> Auto-synced by GitHub Actions every 6 hours · **Last updated:** `2026-12-28 05:29 UTC` · **Active feeds:** `12/13` · **Tracked items:** `93`
+> Auto-synced by GitHub Actions every 6 hours · **Last updated:** `2026-12-28 05:30 UTC` · **Active feeds:** `11/13` · **Tracked items:** `93`
 
 ## Connected Regulatory Sources
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | Dubai Financial Services Authority | **DFSA** | UAE (DIFC) | GCC | ✅ Active | [Portal](https://www.dfsa.ae/news) |
 | Central Bank of the UAE | **CBUAE** | UAE | GCC | ✅ Active | [Portal](https://www.centralbank.ae/en/news-and-publications/news-and-insights/) |
-| Saudi Central Bank | **SAMA** | Saudi Arabia | GCC | ✅ Active | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) |
+| Saudi Central Bank | **SAMA** | Saudi Arabia | GCC | ⚠️ Pending | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) |
 | ADGM Financial Services Regulatory Authority | **ADGM FSRA** | UAE (ADGM) | GCC | ✅ Active | [Portal](https://www.adgm.com/media/announcements) |
 | Central Bank of Bahrain | **CBB** | Bahrain | GCC | ✅ Active | [Portal](https://www.cbb.gov.bh/media-center/) |
 | Qatar Central Bank | **QCB** | Qatar | GCC | ✅ Active | [Portal](https://www.qcb.gov.qa/) |

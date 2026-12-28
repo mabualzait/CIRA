@@ -62,7 +62,7 @@ CIRA connects directly to **13 live central bank & financial regulatory feeds** 
 A scheduled GitHub Actions workflow ([`sync-regulations.yml`](.github/workflows/sync-regulations.yml)) pulls fresh announcements **every 6 hours**, auto-classifies each item by compliance domain (AML/CFT, Cyber & Operational Resilience, Digital Assets & FinTech, Prudential & Capital, Enforcement, ESG, Monetary Policy), updates `data/regulatory_feed/`, and refreshes the live table below automatically.
 
 <!-- REGULATORY_UPDATES:START -->
-> **Last synced:** `2026-12-28 05:29 UTC` · **Active feeds:** `12/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
+> **Last synced:** `2026-12-28 05:30 UTC` · **Active feeds:** `11/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
 
 ### GCC & MENA Central Banks & Regulators
 
