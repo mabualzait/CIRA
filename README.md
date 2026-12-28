@@ -62,7 +62,7 @@ CIRA connects directly to **13 live central bank & financial regulatory feeds** 
 A scheduled GitHub Actions workflow ([`sync-regulations.yml`](.github/workflows/sync-regulations.yml)) pulls fresh announcements **every 6 hours**, auto-classifies each item by compliance domain (AML/CFT, Cyber & Operational Resilience, Digital Assets & FinTech, Prudential & Capital, Enforcement, ESG, Monetary Policy), updates `data/regulatory_feed/`, and refreshes the live table below automatically.
 
 <!-- REGULATORY_UPDATES:START -->
-> **Last synced:** `2026-12-28 05:33 UTC` · **Active feeds:** `12/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
+> **Last synced:** `2026-12-28 14:54 UTC` · **Active feeds:** `12/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
 
 ### GCC & MENA Central Banks & Regulators
 
@@ -75,8 +75,8 @@ A scheduled GitHub Actions workflow ([`sync-regulations.yml`](.github/workflows/
 | `2026-12-17` | **DFSA** | UAE (DIFC) | General Regulatory | [Notice of Consultation Paper Release: CP 175](https://www.dfsa.ae/news/notice-consultation-paper-release-cp-175) |
 | `2026-12-15` | **CBB** | Bahrain | General Regulatory | [CBB Celebrates Bahrain National Day - Central Bank of Bahrain](https://news.google.com/rss/articles/CBMifEFVX3lxTE9kdjdsUzlQRDRpSGFYU2pneDN6dWJZdWg4d1pJbWdhbXd5VS0wSVpGYWFPWnFtOGJQUXdOMk5OZEJIcjZBeTJIeUZ6Snk0QU90d3pmQlhuaW5VcW1RTHlULWtTRjNSZ3N1Wk5GeXVaYnJyblpMb2hUNDRRYms?oc=5) |
 | `2026-12-10` | **ADGM FSRA** | UAE (ADGM) | General Regulatory | [ADGM’s FSRA and Academy Sign an MoU to Enhance the Financial Centre’s Compliance Ecosystem - ADGM](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS21Id2x4eFFxSE03ZWFDUkZHS3lfYTgzZWVINW1weUpwLXl3OUNaY0NQQVN1SjBnc3V0VndHSzFueHU2aXFqaEljRjEzMmZ1N1JmLXY1LTZieTM1a2VpM3Q5SEwxR2l1TGNjV0lENmRkVk1lN1JRU2tLYlJWU0RURw?oc=5) |
+| `2026-12-09` | **ADGM FSRA** | UAE (ADGM) | Digital Assets & FinTech | [ADGM’s FSRA Advances Digital Asset Framework Through Key 2026 Regulatory Reforms - ADGM](https://news.google.com/rss/articles/CBMivAFBVV95cUxOY09fMzBQeldYZ0wweExrNTFISU5sSTJua3lBcHJ5RS1kSmlqelNJSGZsbGF6NVQzSkFCWmtZYTkwZG94eFdNWk9DdHNWeFlFMGEwQ0JZSUtCS0htUHJZRWJ5Zm9IQkpXQlg2V2pnMzdETjJPYU1sWXBGakNsbmVJVVpVVTRqNDhTekVkMGM3RHI3Z2F2NHdIS0gyM3oyZURoZTVWcWJza2pOZlFhVDVCdHVuemRVM0dheWlEWQ?oc=5) |
 | `2026-12-09` | **QCB** | Qatar | General Regulatory | [Qatar Central Bank Deputy Governor Participates in the Islamic Financial Services Board 49th Council Meetin...](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9za2lDTDVua042R05KWjVtdzhkYmtMWWd0WTlkeEV4UXFYN1ZnWVdrVnh5VHVLTTI2SmJXTUJzNTBxeHFJaE90LTNxTlJpWXpUZks0VmFBQWh5ZkRsSTl6cnNRMA?oc=5) |
-| `2026-12-09` | **ADGM FSRA** | UAE (ADGM) | Cyber & Operational Resilience, Consumer Protection & Privacy | [ADGM Registration Authority Publishes Discussion Paper on the Regulatory Governance of Artificial Intellige...](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbkJjSU1TODh6dklTN1NsSENVNGt3ZHVQYkZjMmF6WjB5SWZvTVprVGtaQTRJQzNqVXd3NTVDWjIyckJPUjdHVERPMFZDTXRaYzhHNjlaN3ZUWng4THhmajI0b3BxYmpXcWtiVGI5WXhFTWV3R2VPQzJ1WEZ2cy1BVkQ4djlkb0NvS2pXbFVlRG9VUVMtUC1XWjZndFc2aFdncHF6TTZHNFlWQUxxZFFpaWlUS3JlVzNvbkdwSTZhOWd2dnhJMXJsMmJNQkFlaXI3N3RzcVdMa2F6ajBBanZyVHQwRWljTGVWeGVWM1c4cHk4QzBKaVJn?oc=5) |
 | `2026-10-01` | **DFSA** | UAE (DIFC) | General Regulatory | [Notice of Amendments to Legislation: October 2026](https://www.dfsa.ae/news/notice-amendments-legislation-october-2026) |
 
 ### Global Central Banks & Standard Setters (BIS, Fed, ECB, BoE)
