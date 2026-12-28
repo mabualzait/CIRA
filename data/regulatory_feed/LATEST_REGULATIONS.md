@@ -1,6 +1,6 @@
 # CIRA — Latest Central Bank & Regulatory Announcements
 
-> Auto-synced by GitHub Actions every 6 hours · **Last updated:** `2026-12-28 05:30 UTC` · **Active feeds:** `11/13` · **Tracked items:** `93`
+> Auto-synced by GitHub Actions every 6 hours · **Last updated:** `2026-12-28 05:33 UTC` · **Active feeds:** `12/13` · **Tracked items:** `94`
 
 ## Connected Regulatory Sources
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | Dubai Financial Services Authority | **DFSA** | UAE (DIFC) | GCC | ✅ Active | [Portal](https://www.dfsa.ae/news) |
 | Central Bank of the UAE | **CBUAE** | UAE | GCC | ✅ Active | [Portal](https://www.centralbank.ae/en/news-and-publications/news-and-insights/) |
-| Saudi Central Bank | **SAMA** | Saudi Arabia | GCC | ⚠️ Pending | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) |
+| Saudi Central Bank | **SAMA** | Saudi Arabia | GCC | ✅ Active | [Portal](https://www.sama.gov.sa/en-US/News/Pages/allnews.aspx) |
 | ADGM Financial Services Regulatory Authority | **ADGM FSRA** | UAE (ADGM) | GCC | ✅ Active | [Portal](https://www.adgm.com/media/announcements) |
 | Central Bank of Bahrain | **CBB** | Bahrain | GCC | ✅ Active | [Portal](https://www.cbb.gov.bh/media-center/) |
 | Qatar Central Bank | **QCB** | Qatar | GCC | ✅ Active | [Portal](https://www.qcb.gov.qa/) |
@@ -32,6 +32,7 @@
 | `2026-12-21` | **CBB** | Bahrain | General Regulatory | [CBB Treasury Bills Oversubscribed - Central Bank of Bahrain](https://news.google.com/rss/articles/CBMif0FVX3lxTE5hdlFMRWM1eVFnbUVnOVdHcDZieUNZbjZ1Mlp3eUZBS1RNVHZXaGdyWlhuMGZfUGwxMktHc1lsVEExTmFaZDhMUWFVd3ZXZnFOTG5NV3IxLTFIc2xxeUowNEcxaUpFOXRpQUgxQkZVdWJLYXZkMnJ6WElXUWdaNlU?oc=5) |
 | `2026-12-21` | **BIS FSI** | Global | Digital Assets & FinTech | [Stablecoin 101: a sectoral analysis across regulatory regimes](https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes) |
 | `2026-12-20` | **SAMA** | Saudi Arabia | General Regulatory | [Speeches - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMilwJBVV95cUxPR21NS3BibXp4SFVURlVhZ0l4SnlmUnlubjd1eVVsZzBBVkJ1NEYzcTlRREg3bkpBcUlDVVUwUGkxRnVBUDE5VVlxSGtBMDJBSkcxbWVpaTFzSTZnVVp5UHVFMVBjRmJxWEJzUF83MFdIOU5DQmx5TjZiUFhpQjVEQkJ2Zm5aeVdUM2I1ZHpaVXlBZ2ptZHdIY3IzYndxZGdTUXZwRy00Y0dMWDhiWEhTZDI0Zmt3bTBFYnVhaDR5MXlDT01fRUdwRmhUU2piWTJXb1pKcXRjTWQydXZ1TFRXWW9GYlJ6d3RMVDVweS10TFJ0aGJaLWtDVFNHQWJjWExlNlY0NzUwUnZCNjctWlNUS2d5N3B4dWs?oc=5) |
+| `2026-12-20` | **SAMA** | Saudi Arabia | General Regulatory | [Weekly Point of Sale Transactions - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMisgJBVV95cUxNS2t5ZkIxNmo5VUdWV0lCVWlxdi1femotRXlNdVR2ME1NVmpaQzVFaDY3U3BfSTJrSDRvbFVESUE3d0hPMmFYdnVXcGtZYXRSV2F5VmpMb0xKQ0pMaDg4TkxMYzRvZUV1dE9EcTJBQ2dBWmgySDE0a21WeEV0QjVHUFVaeXFBQ3pldk1ZOXh6OWlGSVA0b1NLY0xRZmx3NHFVTDBscDdGQkV4NzlXRDQ0a3hMXzNvNzZ0clVVVVVxc05qRjlGUk1nRExqTjBRdjFaemlkTFV5V3N5QWdpd25ZOWNJVnotcEZRU1VDVWZsQ2UtM0t1UFc2SVRtY0tmWWJXclhpX3pPcjN6V2F3TFVvZU1TOEI1Yjc0RFlOQjU5Tk9XS2JhUE9vckRCbVZkaGdlT3c?oc=5) |
 | `2026-12-20` | **QCB** | Qatar | General Regulatory | [Qatar Central Bank Issues Regulations on Qatarization in the Banking Sector - Qatar Central Bank](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RNDRFYkJQQjhwSXZuMW9QdjNzZENqdks2NFFRR0dCUV90NTVPdDdIcnFUM1hYNHBYRl9ZWFYwYVJBZ2RZb095TWs4aHJLMVRHYzl0NjZnc0VMaVNueWc?oc=5) |
 | `2026-12-19` | **SAMA** | Saudi Arabia | Monetary Policy | [Reverse Repo Rate - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQWXgxaEdJSkM0VVV0WmhUNE9JQ3E1SjBKdE5pMm1FeDN1b0ZNZ2JpdlByR2paTHF0ZFlEbS1vamJsUmpnN2hXSnhtZHgycHpCcjgxOUZ2am1xaXhoTnhHdkt6T2JFVS02Mks1OHphd2dFbkh4VTlKbHhDd1o4VnJvczlOclVTcG1PM1RZeHJsbTlvNHc1RXV1Um9mNWxsQUtQN0ZqOWNBbHo2SjJvbl9wamc5WG1NcWVtZHlfS3BDeGItTmFJc2lqU1E1WS1hUkk3b2lPVVpaTlQxSnJ2Mkp0d3ZGSVBOVDN3VWNCenV1Vk5tMlVpRHBMVUJ1OThjR25nRUh0UUpRMkJQYVdfN2ZEWGRsbVJTSXU2WFdBRTZNcXBfRVVJdUVOQjZxMTNuUGZtY3EwbG95LXJ0SFdmRFg1ZFJoYw?oc=5) |
 | `2026-12-18` | **SAMA** | Saudi Arabia | General Regulatory | [Monthly Exchange Rates - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVEJUSXN3NVhQTnlvdXlhVGs4dWFPeWZXaW0wVWN1NV9VcFdaMjEyTXhGWW1Ubk4zc0lwaXhpUXNvWHFHUnMzU1h0b0l4SFM4V2hWWFktVFUwU1ZtMFlmaU1IcHBaNjE3NkEyRmZ3OWljTjlORU1Va282OHVkbE1acXFGQnp6SE5NR3hLcmI4dnQzSXJmdExNX3lHODBTemdyYTdzTkE5Um5Xd0NEd0pxd0xaRi1ON1VhMDZqb2JFRk5BTTJzNFZIVmNQNXhnajIzUW0xUk1ENGltaHlLT0NpejUwNDd5cjRnY3BhT3ZjSzhYXzZYek13dDZ5U1lHeDFubE1oZFZ6eG9PbGg4aFdNSjZHaVJuWXYtMUttbHZDMG1Gci1kR0RxeUYyMm5yaEo1cU11SGxOQzJ0OUp6b3Ruc2RoY25pSk5sQmJnbnprSS1DUQ?oc=5) |
@@ -83,4 +84,3 @@
 | `2026-11-25` | **Fed** | United States | General Regulatory | [Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for co...](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm) |
 | `2026-11-25` | **BIS** | Global | Prudential & Capital | [Basel Committee publishes more details on the 2026 assessment of global systemically important banks](https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks) |
 | `2026-11-18` | **BIS** | Global | Prudential & Capital | [Basel Committee discusses risks and vulnerabilities faced by global banking system](https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system) |
-| `2026-11-13` | **Fed** | United States | Cyber & Operational Resilience | [Agencies extend comment period for proposed third-party risk management guidance](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm) |
