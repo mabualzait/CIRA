@@ -62,7 +62,7 @@ CIRA connects directly to **13 live central bank & financial regulatory feeds** 
 A scheduled GitHub Actions workflow ([`sync-regulations.yml`](.github/workflows/sync-regulations.yml)) pulls fresh announcements **every 6 hours**, auto-classifies each item by compliance domain (AML/CFT, Cyber & Operational Resilience, Digital Assets & FinTech, Prudential & Capital, Enforcement, ESG, Monetary Policy), updates `data/regulatory_feed/`, and refreshes the live table below automatically.
 
 <!-- REGULATORY_UPDATES:START -->
-> **Last synced:** `2026-12-29 14:03 UTC` · **Active feeds:** `12/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
+> **Last synced:** `2026-12-29 22:53 UTC` · **Active feeds:** `12/13` central banks & regulators · **Full archive:** [LATEST_REGULATIONS.md](data/regulatory_feed/LATEST_REGULATIONS.md) · [JSON feed](data/regulatory_feed/latest_announcements.json)
 
 ### GCC & MENA Central Banks & Regulators
 
@@ -83,13 +83,13 @@ A scheduled GitHub Actions workflow ([`sync-regulations.yml`](.github/workflows/
 
 | Date | Regulator | Jurisdiction | Domain | Announcement |
 |---|---|---|---|---|
+| `2026-12-29` | **Fed** | United States | General Regulatory | [Agencies release annual asset-size thresholds under Community Reinvestment Act regulations](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm) |
 | `2026-12-21` | **Fed** | United States | Prudential & Capital, Monetary Policy | [Federal Reserve Board announces that its additional capital requirement for the largest and most complex ba...](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm) |
 | `2026-12-21` | **ECB SSM** | European Union | General Regulatory | [Anneli Tuominen: Interview with Handelsblatt](https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html) |
 | `2026-12-21` | **ECB SSM** | European Union | Prudential & Capital | [Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework](https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261221~7e49db3370.en.html) |
 | `2026-12-21` | **BIS FSI** | Global | Digital Assets & FinTech | [Stablecoin 101: a sectoral analysis across regulatory regimes](https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes) |
 | `2026-12-18` | **BIS FSI** | Global | General Regulatory | [Exchange rates in a changing global landscape](https://www.bis.org/publications/bulletin-145-exchange-rates-changing-global-landscape) |
 | `2026-12-18` | **BIS** | Global | General Regulatory | [Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as Euro...](https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central) |
-| `2026-12-17` | **Fed** | United States | Monetary Policy | [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its...](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm) |
 | `2026-12-16` | **BoE PRA** | United Kingdom | General Regulatory | [LIAF03/26 – Low Impact Amendments Finalisation December 2026](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026) |
 <!-- REGULATORY_UPDATES:END -->
 
