@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29 22:53 UTC",
+  "updated_at": "2026-12-30 03:50 UTC",
   "feeds_active": 12,
   "feeds_total": 13,
-  "total_announcements": 120,
+  "total_announcements": 121,
   "sources": {
     "dfsa_uae": {
       "authority": "Dubai Financial Services Authority",
@@ -164,7 +164,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "a033c34c1d740e86",
@@ -215,7 +215,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "5b974f992e794759",
@@ -232,7 +232,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "81aed20f983c6af5",
@@ -250,7 +250,7 @@
         "Prudential & Capital",
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "66455065bbce9595",
@@ -284,7 +284,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "132b8da704af4cf4",
@@ -301,7 +301,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "ee313d648e0f9df1",
@@ -318,7 +318,24 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
+    },
+    {
+      "id": "c5f44810806a566d",
+      "source_id": "sama_ksa",
+      "authority": "Saudi Central Bank",
+      "short_name": "SAMA",
+      "jurisdiction": "Saudi Arabia",
+      "region": "GCC",
+      "title": "Weekly Money Supply - البنك المركزي السعودي",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbGEwbVJ5QXNBRkdyMlpicUtKd2ZPdjhpYm9KVVdMTGExajNhVkhNeUhHcVV4NHZkb0Z0bmFLckU2SUR6aVY5RHZNb0k0bmFJVjlXV0VpR0hhNXdrOWtTMXJsbnkwYmRkQU91MXlGQnFTVXp5YnhBVnNDWmNjNDZ1T0JxTHo3dGV5OXNiREwzXy1CbTA5eEFIOE5VQTJkelBoRWZQZkx5N0xZaldoVmV1T2ZqeFNISVJpVnNVOEtENUcwYVFtZ00yOWFZVFN4S09lck9iX3c2N0NQSWotVENKM0YtVGJveUM3cHBFV2JCNDdXZHJjVDdQY19SYnpyTFBFdzBDN3BVSkhQcGw2cDdjd1o5R2FFd2Yxc2ZMdy13LUJKTm5QcGFVTWxqaG1fQnVfSldPWl9wSktDLTlKOGNiQmpFbWs?oc=5",
+      "published_at": "2026-12-21T10:56:52+00:00",
+      "published_date": "2026-12-21",
+      "summary": "Weekly Money Supply البنك المركزي السعودي",
+      "domains": [
+        "General Regulatory"
+      ],
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "b3d0a6c5899e37b6",
@@ -352,7 +369,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "df7ef8526dd6c162",
@@ -369,7 +386,7 @@
       "domains": [
         "Digital Assets & FinTech"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "8bf0ad8ca0321811",
@@ -386,7 +403,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "f9e3994843f83dc6",
@@ -420,7 +437,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "f7e7c4eadda1dd4f",
@@ -437,7 +454,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "5c488b764a7b9c8d",
@@ -471,7 +488,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "75cddfad19a4a851",
@@ -488,7 +505,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "fb573bfb43a7382d",
@@ -505,7 +522,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "c160cb678009ae2b",
@@ -522,7 +539,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "9000d3ea70f2a440",
@@ -556,7 +573,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "3fbed59e28c7f07e",
@@ -573,7 +590,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "91d8a9c743ce41cb",
@@ -590,7 +607,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "d6893f1c1c50b1cb",
@@ -607,7 +624,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "1d7c24f67cd38347",
@@ -624,7 +641,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "bc09ee7b8da77bc3",
@@ -641,7 +658,7 @@
       "domains": [
         "Cyber & Operational Resilience"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "fb5acfefacfc040b",
@@ -658,7 +675,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "244abf3065400551",
@@ -675,7 +692,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "a8ae1acde12e434f",
@@ -692,7 +709,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "81146105801ab34b",
@@ -709,7 +726,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "0f87f0e32771d1ed",
@@ -726,7 +743,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "805a2b172a052623",
@@ -743,7 +760,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "034d8ac40019f573",
@@ -760,7 +777,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "384eac95d774bca3",
@@ -777,7 +794,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "0c40c6999c80674f",
@@ -794,7 +811,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "c80b9c5e0911a97b",
@@ -811,7 +828,7 @@
       "domains": [
         "Cyber & Operational Resilience"
       ],
-      "fetched_at": "2026-12-29T22:53:44.244390+00:00"
+      "fetched_at": "2026-12-30T03:50:42.570527+00:00"
     },
     {
       "id": "7f306de807a0e457",
@@ -845,7 +862,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "a3d9f08610643e42",
@@ -862,7 +879,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "ab8ad248ae823479",
@@ -879,7 +896,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "5810c6a202d019df",
@@ -896,7 +913,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "13b5e0b9cc803ee4",
@@ -913,7 +930,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "a7faa3666f44fa53",
@@ -931,7 +948,7 @@
         "Cyber & Operational Resilience",
         "Digital Assets & FinTech"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "5303cc35ef4d883f",
@@ -948,7 +965,7 @@
       "domains": [
         "Digital Assets & FinTech"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "df7178aa967ccea4",
@@ -965,7 +982,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "8973022d06b2c35d",
@@ -982,7 +999,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "a2d8c4a9f36cdd53",
@@ -1000,7 +1017,7 @@
         "Cyber & Operational Resilience",
         "Consumer Protection & Privacy"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "e98eca4f3141f0b6",
@@ -1017,7 +1034,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "c724071de47218db",
@@ -1034,7 +1051,7 @@
       "domains": [
         "Cyber & Operational Resilience"
       ],
-      "fetched_at": "2026-12-29T22:53:41.974406+00:00"
+      "fetched_at": "2026-12-30T03:50:40.282215+00:00"
     },
     {
       "id": "57929a4f8d615cde",
@@ -1051,7 +1068,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "7b391fc7e09b4b5c",
@@ -1068,7 +1085,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "87b7810633374b5a",
@@ -1085,7 +1102,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "f6d0df2754b54c6e",
@@ -1119,7 +1136,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "e364239e4e3c7f64",
@@ -1136,7 +1153,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.982315+00:00"
+      "fetched_at": "2026-12-30T03:50:39.129540+00:00"
     },
     {
       "id": "65fbc6e22401c343",
@@ -1154,7 +1171,7 @@
         "Digital Assets & FinTech",
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "8ff9735b89bd18c8",
@@ -1188,7 +1205,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.277770+00:00"
+      "fetched_at": "2026-12-30T03:50:43.713517+00:00"
     },
     {
       "id": "3fb49290b7f81262",
@@ -1205,7 +1222,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "1ea383a7b423d13a",
@@ -1222,7 +1239,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "bd067a5ff58703bc",
@@ -1239,7 +1256,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "5e9647f577ec69e8",
@@ -1256,7 +1273,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "59242cce67dc4105",
@@ -1273,7 +1290,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:41.548552+00:00"
+      "fetched_at": "2026-12-30T03:50:39.722687+00:00"
     },
     {
       "id": "e2f4a4ed69114662",
@@ -1291,7 +1308,7 @@
         "Prudential & Capital",
         "Consumer Protection & Privacy"
       ],
-      "fetched_at": "2026-12-29T22:53:45.920947+00:00"
+      "fetched_at": "2026-12-30T03:50:43.938410+00:00"
     },
     {
       "id": "66b88af85b67bafb",
@@ -1308,7 +1325,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "850142e74c36c287",
@@ -1325,7 +1342,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "dbbe5d9fb04056ba",
@@ -1342,7 +1359,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "1f642e369dfa6d9d",
@@ -1359,7 +1376,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "efe2a75f0586951f",
@@ -1376,7 +1393,7 @@
       "domains": [
         "Cyber & Operational Resilience"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "30136907f4910553",
@@ -1393,7 +1410,7 @@
       "domains": [
         "Digital Assets & FinTech"
       ],
-      "fetched_at": "2026-12-29T22:53:43.379822+00:00"
+      "fetched_at": "2026-12-30T03:50:41.765326+00:00"
     },
     {
       "id": "1c40cd36ed2466c9",
@@ -1410,7 +1427,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "79c0d681c9ab97ba",
@@ -1427,7 +1444,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:44.400479+00:00"
+      "fetched_at": "2026-12-30T03:50:42.697730+00:00"
     },
     {
       "id": "3193e659e6d3b182",
@@ -1444,7 +1461,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "49af0246a0a464e2",
@@ -1479,7 +1496,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "4a12bfe39cee3365",
@@ -1496,7 +1513,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "7d76527a810c913a",
@@ -1513,7 +1530,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "d83b55dc6dcbbc2c",
@@ -1530,7 +1547,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "e2b284b68fa84c83",
@@ -1547,7 +1564,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "709c552ce372277d",
@@ -1564,7 +1581,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "650bb93918a92a96",
@@ -1581,7 +1598,7 @@
       "domains": [
         "Prudential & Capital"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "dff3c3e44ff4166e",
@@ -1598,7 +1615,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "543ebeef214a7618",
@@ -1615,7 +1632,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "7d2fa49372e3b17f",
@@ -1632,7 +1649,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "4b0b56f55ec330e8",
@@ -1649,7 +1666,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "410300345178d180",
@@ -1668,7 +1685,7 @@
         "Enforcement & Licensing",
         "Consumer Protection & Privacy"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "fec6ececa29ed09a",
@@ -1719,7 +1736,7 @@
       "domains": [
         "Monetary Policy"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "c8ddc7be6aa44910",
@@ -1736,7 +1753,7 @@
       "domains": [
         "Cyber & Operational Resilience"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "9b7da548d6f00a88",
@@ -1753,7 +1770,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "f422ba41d4673677",
@@ -1770,7 +1787,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "72ca098ad4f5b32b",
@@ -1787,7 +1804,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "88ec253a53682528",
@@ -1804,7 +1821,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "743edfee9cb8f155",
@@ -1872,7 +1889,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.268652+00:00"
+      "fetched_at": "2026-12-30T03:50:40.589056+00:00"
     },
     {
       "id": "1e40bd42666d3d01",
@@ -1940,7 +1957,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "d09653f58c45847b",
@@ -1957,7 +1974,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.472525+00:00"
+      "fetched_at": "2026-12-30T03:50:38.584407+00:00"
     },
     {
       "id": "ff8d618394ec45c6",
@@ -1974,7 +1991,7 @@
       "domains": [
         "ESG & Climate Risk"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "dd4e646edcddcd36",
@@ -1991,7 +2008,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:40.160105+00:00"
+      "fetched_at": "2026-12-30T03:50:38.129720+00:00"
     },
     {
       "id": "23163836768289de",
@@ -2094,7 +2111,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "c505ecfa49b4866c",
@@ -2145,7 +2162,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "c90682c48641fa5a",
@@ -2162,7 +2179,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "fe1f4d178c36efcc",
@@ -2179,7 +2196,7 @@
       "domains": [
         "General Regulatory"
       ],
-      "fetched_at": "2026-12-29T22:53:42.612111+00:00"
+      "fetched_at": "2026-12-30T03:50:40.983036+00:00"
     },
     {
       "id": "1dd9a4db5892c6d8",
