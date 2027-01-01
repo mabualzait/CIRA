@@ -1,6 +1,6 @@
 # CIRA — Latest Central Bank & Regulatory Announcements
 
-> Auto-synced by GitHub Actions every 6 hours · **Last updated:** `2027-01-01 14:00 UTC` · **Active feeds:** `12/13` · **Tracked items:** `147`
+> Auto-synced by GitHub Actions every 6 hours · **Last updated:** `2027-01-01 22:56 UTC` · **Active feeds:** `12/13` · **Tracked items:** `149`
 
 ## Connected Regulatory Sources
 
@@ -24,6 +24,7 @@
 
 | Date | Regulator | Jurisdiction | Domain | Announcement |
 |---|---|---|---|---|
+| `2027-01-01` | **SAMA** | Saudi Arabia | General Regulatory | [Weekly Point of Sale Transactions - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMisgJBVV95cUxPNmpoN1ZMcGM5blpDSzdKbzNiSVpZMFZVRkxjOGdIYjFQM1E3dm93SWpXTGl6TjhYZ0pIZjBBUVJ2SkdwY2V3eVRDcjJ0aWd2RWFHMTU2bXFkM0xVeUQwRVQxMGJyNG1jNm9kMHo1TXlLSUhfRWs5bng5dDFTeUdpWkdWd2lDYVBDUld0aGpkTzZPbjUyNElheWNJMUFqOGw1eVlCOHZzZGlaMFBsTHQtbmswWGxYMVRYc29RajBjNkRHMFJkS0JKdG9sSzRleDd2RF9GOVRPblVjVnNpMGh2OWt2OUY2QWNyTWNacXRWTzZKOVZfNmNOZ21kTFZrWWYxemk5ZzlLMXV6Q21KQm1UaFJ1VjJlUFFSLVl3YzhpVFgzNUp1Y2FaTDl3XzE5ZDl0T3c?oc=5) |
 | `2026-12-31` | **SAMA** | Saudi Arabia | General Regulatory | [The Weekly Average of Repo and Reverse Repo - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWDg0V0s2bDF4RkNmYnVoZlc2dUZURHA0QWlXTmhNc1M0OFQyU0xWVlZJNmltTGc4aGxwc0hWZldCUVJ4emhWZU5yRmw4cjg3WEZGSkZpLTl6bS0tRklUWUkxTWlubUxWaDI5TXZSNEo1Tm14RURhQUxCNkpBTjFoOGtnZkVNeUxjaWlyaXJ0bXRnMWJXN0VTb25Pd3NDUW83dEhadUVOUVRVa2pMc2JDSWk1b3B0dVdiZ2swNWplc0w0blEweE9Bb3JLbjhBV1lKMnp2T3k4T3BJREdReUV2cDVNeUxPektlcDNJN25Ub0wxak1sUUhiamduZ19lUEFYLWl0VG1qb0pVTjg5WkNiQ253WGFxaDNsQTVjcW1Rc3Y3T1BtQWkwYXlqTGgzWWxNQmF6V2tKcWFXajRTbTVsdGFtOXVDV3VCbjcwd2ljY3laUWJ1MGtr?oc=5) |
 | `2026-12-31` | **SAMA** | Saudi Arabia | Monetary Policy | [Inflation Report details - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQdEhaRjlDZjdrdFE5ZkFLY1hKemRxR1hUZHVuRmt6YVk0cHJUd1g3WE1Oa21kMkppSEM5c3dxTjRhWmVoejlDZjQ4YnRQa2VFWFJLcmVBWEgxTHJpOTNGdldfWWxRYnM0ZHhIX012aXQ1MXZyUXVVZFFYZW00ZUZJVnYxcHZMcjAyMzNlNzVwQVY3SllXanNNOTh5TW9fUHVwMk1KWWpnVjdHRnppSEJUSzR5TGxQdVRzZWZKbW44X3BJRU5DaTZGTjB5RDhRWnZrQjJ3SWRoQXBUdXEtVGJ6ZWZ5b2gyd3FzckJMTEJ1aVd6MXlPSlNlb0pSZ0NPdUVUMUdjMmMybjB0NjJYQk1oWmE4V09nbzVpbzNnM3NqWWdlcGtZRUtySmRldUo4aWlBcGVIX2dUV29TTVZYZmZyZFp6ZzV5Y2ZSck03MFV0dG1jdmJDZUUwaw?oc=5) |
 | `2026-12-30` | **SAMA** | Saudi Arabia | General Regulatory | [Weekly Point of Sale Transactions - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMirgJBVV95cUxQeDFER2VXX3ZBdFhoUDZwOEs3UnNkRVRwNUhTLW85NmFoRWo1dnpHSkZHX0N1Vkl6VG8zYXN4OHBqMlRKU1I2MVhJNUhONGZEU1Z2SU4xenlYVThweW5lVUFscU9Sb09EMTBXUzR1d0JrNF81b3ZSMkc2cS1saXNjbDNpeFZxd0UwV1BfRkFycmVuME9jSlRua044M0xhdFlVcVVLZmNFbVN0cjZ6N2NNNmxKdmZGTHZnZS02NncydWE2MDFObHh4T2dpa1U3Q0h4UFN6ckNIWVlXUG9fWDZFaDhsUXJUZEVZdXFaZzFwc3FDSUxOSzhsUkZrb3dyVDVHUnVZUjE3WkpudU50Y05CTnhVem9kX1hzNHF0LTNCRXRWLWRSbnFtTGl2Y2drZw?oc=5) |
@@ -83,4 +84,3 @@
 | `2026-12-11` | **BIS FSI** | Global | Cyber & Operational Resilience | [AI misalignment and the limits of market discipline](https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline) |
 | `2026-12-10` | **SAMA** | Saudi Arabia | General Regulatory | [The Saudi Central Bank’s Issuances of Purple and Yellow Gold - البنك المركزي السعودي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GTjZSM2cyeDhxYnk5YzFQSVlnTWFqLU9ENmUtdlhtMmc1X3BlT25mcmdGSmo4aG44ellLeUVxUU44OVZhVFU0UXBTc3F4YkJwMXdTRnIwbVp5MlU?oc=5) |
 | `2026-12-10` | **Fed** | United States | Prudential & Capital | [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the b...](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) |
-| `2026-12-10` | **ADGM FSRA** | UAE (ADGM) | General Regulatory | [ADGM’s FSRA and Academy Sign an MoU to Enhance the Financial Centre’s Compliance Ecosystem - ADGM](https://news.google.com/rss/articles/CBMigAFBVV95cUxQS21Id2x4eFFxSE03ZWFDUkZHS3lfYTgzZWVINW1weUpwLXl3OUNaY0NQQVN1SjBnc3V0VndHSzFueHU2aXFqaEljRjEzMmZ1N1JmLXY1LTZieTM1a2VpM3Q5SEwxR2l1TGNjV0lENmRkVk1lN1JRU2tLYlJWU0RURw?oc=5) |
